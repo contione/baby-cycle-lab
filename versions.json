@@ -19,5 +19,12 @@
     "date": "2026.12.21",
     "testedAt": "2026-12-21T22:30:45+08:00",
     "path": "versions/2026-12-21-2230-deepseek-v4-flash.html"
+  },
+  {
+    "id": "2026-12-21-2256-deepseek-v4-flash",
+    "model": "deepseek-v4-flash",
+    "date": "2026.12.21",
+    "testedAt": "2026-12-21T22:56:51+08:00",
+    "path": "versions/2026-12-21-2256-deepseek-v4-flash.html"
   }
 ]
