@@ -1,43 +1,52 @@
 # Baby Cycle Lab
 
-一个无依赖的静态 HTML/SVG 动画实验归档站，主题是奶娃骑自行车。每个版本都是独立 HTML，支持离线打开和 GitHub Pages。
+一个无依赖的静态 HTML/SVG 模型实验归档站，主题是“奶娃骑自行车”。每次实验都是独立 HTML，便于复查、对比和在 GitHub Pages 上访问。
 
-## 项目结构
+- GitHub：<https://github.com/contione/baby-cycle-lab>
+- 在线访问：<https://contione.github.io/baby-cycle-lab/>
 
-- `index.html` 是最新版本首页
-- `versions/` 保存不可覆盖的历史版本
-- `versions.json` 是唯一版本清单
-- `templates/experiment.html` 是统一页面外壳
-- `tools/experiment.py` 负责创建草稿、归档版本和同步选择器
-- `AGENTS.md` 记录项目协作约定
+## 下一次测试提示词
+
+```text
+创建一个 HTML，用 SVG 绘制奶娃骑自行车的 2D 动画，标注测试时间和模型版本：gpt-6.3-astra。
+```
+
+下次只换模型名，不需要补充排版要求。`AGENTS.md` 规定从空白画布独立创作，不参考历史 SVG。模板固定标题、画布、下方控制栏和档案信息。“日期 · 模型”位于控制栏右侧，手机端排在控件下方。
 
 ## 实验流程
 
-在项目根目录运行：
+1. 新建草稿：
 
-```powershell
-rtk proxy python tools/experiment.py new "模型名称"
-```
+   ```powershell
+   rtk proxy python tools/experiment.py new "模型名称"
+   ```
 
-只编辑新生成的 `draft.html` 中六个 EDIT 区域。完成 SVG 与动画后运行：
+   在项目根目录创建 `draft.html`，并自动记录上海时间（`+08:00`）作为本次实验的开工时间。
 
-```powershell
-rtk proxy python tools/experiment.py finish
-rtk proxy python tools/experiment.py check
-```
+2. 编辑 `draft.html`：只在六个 `EDIT` 区域写标题、简介、图注、SVG 和动画逻辑。模板 `templates/experiment.html` 自带播放器和归档布局。先预览草稿，移除两处 TODO，确认动画可用。
 
-页面会记录 Asia/Shanghai 的测试时间。模型标签是实验记录，不代表独立验证了后端模型身份。
+3. 完成本次实验后归档：
+
+   ```powershell
+   rtk proxy python tools/experiment.py finish
+   ```
+
+   命令负责本地归档、追加 `versions.json`、更新首页并同步全部历史页面的版本选择器；不执行 Git 操作。历史作品原件不修改。
+
+4. 检查一致性：
+
+   ```powershell
+   rtk proxy python tools/experiment.py check
+   ```
+
+`versions.json` 是唯一维护的版本目录。工具自动把全部版本选项写入 HTML，方便离线打开；在线时会读取最新目录。归档文件名包含日期、时分和模型名，已存在的文件不会被覆盖。旧实验保留原始排版。
 
 ## 本地预览
+
+项目无需安装依赖。在根目录运行：
 
 ```powershell
 rtk proxy python -m http.server 4173
 ```
 
-打开 <http://localhost:4173/>，检查桌面和移动尺寸下的动画、暂停、速度、重启、历史链接和减少动态效果。
-
-## GitHub Pages
-
-将仓库推送到 GitHub 后，在仓库设置中选择 GitHub Pages，来源选择 `Deploy from a branch`，分支选择 `main`，目录选择 `/ (root)`。项目已包含 `.nojekyll`，无需构建步骤。
-
-首次版本使用当前实验标签 `gpt-6.3-astra`，后续可在创建草稿时替换为新的模型标签。
+然后打开 <http://localhost:4173/>。请在桌面和移动尺寸下检查动画、暂停/继续、速度、重启、历史链接和减少动态效果；页面显示的模型标签只是实验记录，不独立证明后端实际模型身份。
