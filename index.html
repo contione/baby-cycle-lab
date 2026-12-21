@@ -5,9 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light">
   <meta name="theme-color" content="#f7efe2">
-  <meta name="description" content="奶娃骑自行车 · SVG 2D 动画实验 · Gemini 4 Neon · 2026.12.21">
+  <meta name="description" content="奶娃骑自行车 · SVG 2D 动画实验 · deepseek-v4-flash · 2026.12.21">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Ccircle cx='19' cy='23' r='16' fill='%23ff731c'/%3E%3Cpath d='M18 8Q19 -2 35 2Q30 12 18 8' fill='%23107369'/%3E%3C/svg%3E">
-  <title>奶娃骑自行车 · Gemini 4 Neon · 2026.12.21 | Baby Cycle Lab</title>
+  <title>奶娃骑自行车 · deepseek-v4-flash · 2026.12.21 | Baby Cycle Lab</title>
   <style>
     :root {
       --paper: #f7efe2;
@@ -111,19 +111,19 @@
         BABY CYCLE LAB
       </div>
       <div class="mast-right">
-        <span class="mast-vol">FIELD NOTES / VOL. 02</span>
+        <span class="mast-vol">FIELD NOTES / VOL. 03</span>
         <a class="mast-link" href="https://github.com/contione/baby-cycle-lab" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
       </div>
     </header>
 
     <section class="intro">
       <div>
-        <div class="kicker"><span class="kicker-dot" aria-hidden="true"></span>MOTION STUDY &nbsp;/&nbsp; 002</div>
-        <h1><!-- EDIT:heading -->Toddler <i>Cruise.</i><!-- /EDIT --></h1>
+        <div class="kicker"><span class="kicker-dot" aria-hidden="true"></span>MOTION STUDY &nbsp;/&nbsp; 003</div>
+        <h1><!-- EDIT:heading -->Milk <i>Run.</i><!-- /EDIT --></h1>
       </div>
       <div class="notes">
-        <b><!-- EDIT:name -->奶娃骑自行车<!-- /EDIT --></b>
-        <p><!-- EDIT:description -->戴着小熊头盔的胖奶娃蹬着带辅助轮的复古童车穿过晨光公园，车篮里装着奶瓶与小熊，风车和彩带一路迎风飞旋。<!-- /EDIT --></p>
+        <b><!-- EDIT:name -->奶娃的晨风送奶车<!-- /EDIT --></b>
+        <p><!-- EDIT:description -->晨光里，奶娃系着会飘的珊瑚围巾，蹬着小单车穿过开满雏菊的青绿山坡，车篮里还稳稳放着两瓶牛奶。<!-- /EDIT --></p>
       </div>
     </section>
 
@@ -131,813 +131,251 @@
       <div class="window">
         <svg id="scene" viewBox="0 0 1200 530" preserveAspectRatio="xMidYMid slice" role="img" aria-labelledby="art-title art-desc" xmlns="http://www.w3.org/2000/svg">
           <!-- EDIT:svg -->
-          <title id="art-title">奶娃骑自行车</title>
-          <desc id="art-desc">阳光温暖的晨间公园车道上，一个戴着小熊耳朵头盔、穿条纹衫和背带裤的胖奶娃正开心蹬着带辅助轮的复古珊瑚红童车向右骑行；编织前车篮里放着奶瓶和毛绒小熊，车把彩带与篮边小风车随风转动，两只小蝴蝶伴随骑行。</desc>
+          <title id="art-title">奶娃的晨风送奶车</title>
+          <desc id="art-desc">朝霞下的青绿草坡上，戴芥末黄婴儿帽、系珊瑚色围巾的奶娃骑着珊瑚红小自行车向右前行，车篮里装着两瓶牛奶，风车与路边花丛随晨风流动。</desc>
           <defs>
-            <linearGradient id="sky-grad" x1="0" y1="0" x2="0" y2="1">
-              <stop offset="0%" stop-color="#9ad7e3"/>
-              <stop offset="46%" stop-color="#daf0e7"/>
-              <stop offset="78%" stop-color="#fbedcf"/>
-              <stop offset="100%" stop-color="#f9cea0"/>
+            <linearGradient id="bcl-sky-grad" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#FFE8C7"/><stop offset=".55" stop-color="#F8C69C"/><stop offset="1" stop-color="#F3AE8B"/>
             </linearGradient>
-            <radialGradient id="sun-glow" cx="50%" cy="50%" r="50%">
-              <stop offset="0%" stop-color="#fff9db" stop-opacity="0.95"/>
-              <stop offset="42%" stop-color="#ffe18c" stop-opacity="0.45"/>
-              <stop offset="100%" stop-color="#ffd275" stop-opacity="0"/>
-            </radialGradient>
-            <linearGradient id="far-hill-grad" x1="0" y1="0" x2="0" y2="1">
-              <stop offset="0%" stop-color="#99c5be"/>
-              <stop offset="100%" stop-color="#76a6a1"/>
+            <linearGradient id="bcl-road-grad" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#F9D8A5"/><stop offset="1" stop-color="#EFB67E"/>
             </linearGradient>
-            <linearGradient id="mid-hill-grad" x1="0" y1="0" x2="0" y2="1">
-              <stop offset="0%" stop-color="#96c077"/>
-              <stop offset="100%" stop-color="#709f58"/>
-            </linearGradient>
-            <linearGradient id="verge-grad" x1="0" y1="0" x2="0" y2="1">
-              <stop offset="0%" stop-color="#7eab5c"/>
-              <stop offset="100%" stop-color="#5d8a43"/>
-            </linearGradient>
-            <linearGradient id="road-grad" x1="0" y1="0" x2="0" y2="1">
-              <stop offset="0%" stop-color="#ead0b1"/>
-              <stop offset="52%" stop-color="#ddb993"/>
-              <stop offset="100%" stop-color="#caa179"/>
-            </linearGradient>
-            <linearGradient id="fg-grass-grad" x1="0" y1="0" x2="0" y2="1">
-              <stop offset="0%" stop-color="#548441"/>
-              <stop offset="100%" stop-color="#355a28"/>
-            </linearGradient>
-            <linearGradient id="frame-grad" x1="0" y1="0" x2="0" y2="1">
-              <stop offset="0%" stop-color="#f37c63"/>
-              <stop offset="100%" stop-color="#d84c38"/>
-            </linearGradient>
-            <linearGradient id="helmet-grad" x1="0.15" y1="0" x2="0.85" y2="1">
-              <stop offset="0%" stop-color="#95dbd5"/>
-              <stop offset="55%" stop-color="#50a5a2"/>
-              <stop offset="100%" stop-color="#30787b"/>
-            </linearGradient>
-            <radialGradient id="skin-grad" cx="42%" cy="34%" r="68%">
-              <stop offset="0%" stop-color="#ffebd8"/>
-              <stop offset="68%" stop-color="#fcd4b2"/>
-              <stop offset="100%" stop-color="#eeb58a"/>
-            </radialGradient>
-            <linearGradient id="overall-grad" x1="0" y1="0" x2="0.3" y2="1">
-              <stop offset="0%" stop-color="#51979e"/>
-              <stop offset="100%" stop-color="#2e676f"/>
-            </linearGradient>
-            <linearGradient id="overall-far-grad" x1="0" y1="0" x2="0" y2="1">
-              <stop offset="0%" stop-color="#3d7a82"/>
-              <stop offset="100%" stop-color="#235158"/>
-            </linearGradient>
-            <linearGradient id="saddle-grad" x1="0" y1="0" x2="0" y2="1">
-              <stop offset="0%" stop-color="#d78742"/>
-              <stop offset="100%" stop-color="#9f5722"/>
-            </linearGradient>
-            <linearGradient id="basket-grad" x1="0" y1="0" x2="0" y2="1">
-              <stop offset="0%" stop-color="#ebc07d"/>
-              <stop offset="100%" stop-color="#c98e46"/>
-            </linearGradient>
-            <linearGradient id="bib-grad" x1="0" y1="0" x2="0" y2="1">
-              <stop offset="0%" stop-color="#ffe082"/>
-              <stop offset="100%" stop-color="#f4be48"/>
-            </linearGradient>
-            <linearGradient id="milk-grad" x1="0" y1="0" x2="1" y2="0">
-              <stop offset="0%" stop-color="#fffef9"/>
-              <stop offset="70%" stop-color="#f6eedc"/>
-              <stop offset="100%" stop-color="#e5d7be"/>
-            </linearGradient>
-
-            <!-- Tile: Soft Clouds (1200px) -->
-            <g id="tile-clouds">
-              <g opacity="0.92">
-                <path d="M236 126h130a24 24 0 0 0-4-47 36 36 0 0 0-69-10 28 28 0 0 0-50 18 20 20 0 0 0-7 39Z" fill="#fffaf0"/>
-                <path d="M250 126h112a14 14 0 0 0 0-12H250a10 10 0 0 0 0 12Z" fill="#f7dec0" opacity="0.55"/>
-              </g>
-              <g opacity="0.88">
-                <path d="M430 88h104a18 18 0 0 0-2-36 28 28 0 0 0-53-9 22 22 0 0 0-41 13 16 16 0 0 0-8 32Z" fill="#fffaf0"/>
-                <path d="M442 88h88a8 8 0 0 0 0-9h-88a7 7 0 0 0 0 9Z" fill="#f7dec0" opacity="0.5"/>
-              </g>
-              <g opacity="0.92">
-                <path d="M742 136h154a26 26 0 0 0-4-51 42 42 0 0 0-80-11 30 30 0 0 0-58 20 22 22 0 0 0-12 42Z" fill="#fffaf0"/>
-                <path d="M758 136h132a12 12 0 0 0 0-13H758a10 10 0 0 0 0 13Z" fill="#f7dec0" opacity="0.55"/>
-              </g>
-              <g opacity="0.85">
-                <path d="M1044 96h94a17 17 0 0 0-3-34 25 25 0 0 0-48-6 20 20 0 0 0-37 13 14 14 0 0 0-6 27Z" fill="#fffaf0"/>
-              </g>
+            <clipPath id="bcl-road-clip"><path d="M0 454 C180 447 330 451 520 455 C760 460 980 448 1200 451 L1200 530 L0 530 Z"/></clipPath>
+            <clipPath id="bcl-torso-clip"><path d="M548 333 C538 312 548 284 574 273 C592 266 614 270 624 285 C632 299 625 317 610 333 C589 348 560 349 548 333 Z"/></clipPath>
+            <g id="bcl-daisy">
+              <path d="M0 0 Q-4 -16 1 -33" fill="none" stroke="#1E595B" stroke-width="4.2" stroke-linecap="round"/>
+              <path d="M0 -12 Q-16 -22 -18 -8 Q-7 -5 0 -12 Z" fill="#78B99B"/>
+              <path d="M0 -17 Q15 -26 17 -13 Q8 -9 0 -17 Z" fill="#78B99B"/>
+              <g fill="#FFF2CD"><circle cx="1" cy="-48" r="6.4"/><circle cx="8" cy="-43" r="6.4"/><circle cx="8" cy="-35" r="6.4"/><circle cx="1" cy="-30" r="6.4"/><circle cx="-6" cy="-35" r="6.4"/><circle cx="-6" cy="-43" r="6.4"/></g>
+              <circle cx="1" cy="-39" r="6.2" fill="#F1A43C"/>
             </g>
-
-            <!-- Tile: Distant Hills & Cottages (1200px) -->
-            <g id="tile-far-hills">
-              <path d="M0 305 Q150 232 320 274 T640 264 T960 282 T1200 305 L1200 392 L0 392 Z" fill="url(#far-hill-grad)"/>
-              <path d="M0 326 Q190 276 380 306 T760 296 T1100 318 L1200 326 L1200 392 L0 392 Z" fill="#82b0a9" opacity="0.65"/>
-              <!-- Distant storybook cottages -->
-              <g transform="translate(232 248)" opacity="0.78">
-                <rect x="0" y="14" width="26" height="20" rx="1" fill="#f7e8d2"/>
-                <polygon points="-4,15 13,2 30,15" fill="#d97b59"/>
-                <rect x="10" y="22" width="6" height="12" fill="#6b8e8b"/>
-                <rect x="30" y="20" width="18" height="14" fill="#f4dfbe"/>
-                <polygon points="27,21 39,11 51,21" fill="#cf8a49"/>
-              </g>
-              <g transform="translate(838 258)" opacity="0.75">
-                <rect x="0" y="12" width="22" height="18" fill="#f7e8d2"/>
-                <polygon points="-3,13 11,2 25,13" fill="#d97b59"/>
-                <circle cx="34" cy="18" r="10" fill="#6a9b8e"/>
-                <rect x="32.5" y="24" width="3" height="8" fill="#5e7f78"/>
-              </g>
+            <g id="bcl-coral-flower">
+              <path d="M0 0 Q4 -13 0 -25" fill="none" stroke="#1E595B" stroke-width="4.2" stroke-linecap="round"/>
+              <path d="M1 -10 Q17 -21 18 -8 Q9 -4 1 -10 Z" fill="#78B99B"/>
+              <g fill="#F47C62"><circle cx="0" cy="-36" r="6.5"/><circle cx="7" cy="-30" r="6.5"/><circle cx="4" cy="-21" r="6.5"/><circle cx="-4" cy="-21" r="6.5"/><circle cx="-7" cy="-30" r="6.5"/></g>
+              <circle cx="0" cy="-28" r="5" fill="#FFD36B"/>
             </g>
-
-            <!-- Tile: Midground Park Meadow, Trees & Lampposts (1200px) -->
-            <g id="tile-mid-park">
-              <path d="M0 338 Q160 308 320 330 T640 322 T960 336 T1200 338 L1200 396 L0 396 Z" fill="url(#mid-hill-grad)"/>
-              <!-- Tree 1: Warm round oak -->
-              <g transform="translate(116 322)">
-                <path d="M0 36 V-22 M0 -2 L-14 -16 M0 -8 L13 -20" stroke="#7c5438" stroke-width="6.5" stroke-linecap="round"/>
-                <circle cx="-22" cy="-34" r="24" fill="#5b8e4c"/>
-                <circle cx="22" cy="-30" r="22" fill="#689c54"/>
-                <circle cx="0" cy="-50" r="30" fill="#7ab05d"/>
-                <circle cx="-8" cy="-56" r="16" fill="#98c971" opacity="0.72"/>
-              </g>
-              <!-- Park Lamppost 1 -->
-              <g transform="translate(274 334)">
-                <line x1="0" y1="36" x2="0" y2="-46" stroke="#364a4f" stroke-width="4" stroke-linecap="round"/>
-                <path d="M-8 36 H8" stroke="#364a4f" stroke-width="5" stroke-linecap="round"/>
-                <path d="M0 -46 Q0 -58 12 -58" fill="none" stroke="#364a4f" stroke-width="3.2" stroke-linecap="round"/>
-                <path d="M7 -58 H19 L17 -45 H9 Z" fill="#fff1b8" stroke="#364a4f" stroke-width="1.8"/>
-                <path d="M5 -58 Q13 -66 21 -58 Z" fill="#364a4f"/>
-              </g>
-              <!-- Tree 2: Golden-ochre storybook tree -->
-              <g transform="translate(414 326)">
-                <path d="M0 34 V-18 M0 -4 L11 -15" stroke="#7a5136" stroke-width="5.5" stroke-linecap="round"/>
-                <ellipse cx="0" cy="-42" rx="26" ry="34" fill="#d99a3e"/>
-                <ellipse cx="-6" cy="-49" rx="14" ry="20" fill="#ebb75a" opacity="0.75"/>
-                <circle cx="15" cy="-28" r="15" fill="#c68532"/>
-              </g>
-              <!-- Park Bench -->
-              <g transform="translate(552 346)">
-                <rect x="0" y="0" width="54" height="6" rx="2" fill="#be7a47" stroke="#4c3527" stroke-width="1.4"/>
-                <rect x="0" y="9" width="54" height="5" rx="2" fill="#d18e58" stroke="#4c3527" stroke-width="1.4"/>
-                <line x1="8" y1="0" x2="8" y2="23" stroke="#364a4f" stroke-width="3"/>
-                <line x1="46" y1="0" x2="46" y2="23" stroke="#364a4f" stroke-width="3"/>
-              </g>
-              <!-- Tree 3: Lush paired grove -->
-              <g transform="translate(716 324)">
-                <path d="M0 36 V-24 M0 -4 L-12 -16" stroke="#785035" stroke-width="6" stroke-linecap="round"/>
-                <circle cx="-18" cy="-36" r="21" fill="#4f834a"/>
-                <circle cx="18" cy="-34" r="20" fill="#639a55"/>
-                <circle cx="0" cy="-52" r="28" fill="#77ae5c"/>
-                <circle cx="8" cy="-58" r="14" fill="#9bc874" opacity="0.7"/>
-              </g>
-              <!-- Park Lamppost 2 -->
-              <g transform="translate(874 334)">
-                <line x1="0" y1="36" x2="0" y2="-46" stroke="#364a4f" stroke-width="4" stroke-linecap="round"/>
-                <path d="M-8 36 H8" stroke="#364a4f" stroke-width="5" stroke-linecap="round"/>
-                <path d="M0 -46 Q0 -58 12 -58" fill="none" stroke="#364a4f" stroke-width="3.2" stroke-linecap="round"/>
-                <path d="M7 -58 H19 L17 -45 H9 Z" fill="#fff1b8" stroke="#364a4f" stroke-width="1.8"/>
-                <path d="M5 -58 Q13 -66 21 -58 Z" fill="#364a4f"/>
-              </g>
-              <!-- Tree 4: Soft olive poplar -->
-              <g transform="translate(1038 326)">
-                <path d="M0 36 V-26" stroke="#7a5136" stroke-width="5.5" stroke-linecap="round"/>
-                <ellipse cx="0" cy="-48" rx="22" ry="38" fill="#6b9f58"/>
-                <ellipse cx="-5" cy="-54" rx="11" ry="22" fill="#8ec070" opacity="0.72"/>
-                <circle cx="24" cy="-16" r="18" fill="#d99a3e"/>
-                <circle cx="20" cy="-20" r="9" fill="#f0c164" opacity="0.7"/>
-              </g>
+            <g id="bcl-bush">
+              <circle cx="-12" cy="-10" r="12" fill="#73B79A"/><circle cx="3" cy="-15" r="15" fill="#5EA98F"/><circle cx="15" cy="-8" r="10" fill="#7BC0A2"/>
+              <circle cx="-7" cy="-12" r="2.2" fill="#FFEAB8"/><circle cx="6" cy="-18" r="2.2" fill="#FFEAB8"/><circle cx="15" cy="-9" r="2" fill="#F28A63"/>
             </g>
-
-            <!-- Tile: White Picket Fence & Flowering Hedges (600px) -->
-            <g id="tile-fence">
-              <!-- Soft hedges behind fence -->
-              <path d="M0 388 Q28 352 62 366 Q94 344 134 366 Q162 356 186 388 Z" fill="#5e9249"/>
-              <path d="M236 388 Q268 350 306 364 Q340 342 382 368 Q410 356 432 388 Z" fill="#669b4f"/>
-              <path d="M472 388 Q502 354 536 368 Q568 348 600 374 L600 388 Z" fill="#5a8d46"/>
-              <!-- Tiny blossom dots on hedges -->
-              <circle cx="74" cy="364" r="3" fill="#fff5d6"/>
-              <circle cx="106" cy="358" r="2.8" fill="#f9b59d"/>
-              <circle cx="316" cy="360" r="3" fill="#fff5d6"/>
-              <circle cx="352" cy="364" r="2.8" fill="#ffd966"/>
-              <circle cx="534" cy="366" r="3" fill="#f9b59d"/>
-              <!-- Horizontal fence rails -->
-              <rect x="0" y="365" width="600" height="4.5" fill="#f9f1e1" stroke="#c8baa2" stroke-width="0.9"/>
-              <rect x="0" y="379" width="600" height="4.5" fill="#f9f1e1" stroke="#c8baa2" stroke-width="0.9"/>
-              <!-- Pickets spaced every 30px (20 pickets per 600px tile) -->
-              <g id="fence-pickets" fill="#fff9ee" stroke="#c7b89f" stroke-width="1"></g>
+            <g id="bcl-grass" fill="none" stroke="#1D595C" stroke-width="4.2" stroke-linecap="round">
+              <path d="M0 0 Q-2 -11 -8 -18"/><path d="M2 0 Q3 -14 0 -25"/><path d="M4 0 Q9 -11 14 -15"/>
             </g>
-
-            <!-- Tile: Roadway Markings, Curbstones & Verge Flowers (600px) -->
-            <g id="tile-road">
-              <!-- Curbstone joints every 60px -->
-              <g stroke="#b89878" stroke-width="1.6" opacity="0.78">
-                <line x1="0" y1="403" x2="0" y2="413"/>
-                <line x1="60" y1="403" x2="60" y2="413"/>
-                <line x1="120" y1="403" x2="120" y2="413"/>
-                <line x1="180" y1="403" x2="180" y2="413"/>
-                <line x1="240" y1="403" x2="240" y2="413"/>
-                <line x1="300" y1="403" x2="300" y2="413"/>
-                <line x1="360" y1="403" x2="360" y2="413"/>
-                <line x1="420" y1="403" x2="420" y2="413"/>
-                <line x1="480" y1="403" x2="480" y2="413"/>
-                <line x1="540" y1="403" x2="540" y2="413"/>
-              </g>
-              <!-- Bike path dashed cream stripes -->
-              <g fill="#fff4e0" opacity="0.72">
-                <rect x="18" y="435" width="68" height="5" rx="2.5"/>
-                <rect x="168" y="435" width="68" height="5" rx="2.5"/>
-                <rect x="318" y="435" width="68" height="5" rx="2.5"/>
-                <rect x="468" y="435" width="68" height="5" rx="2.5"/>
-              </g>
-              <!-- Warm pebbles & fallen blossom petals on bike path -->
-              <g opacity="0.6">
-                <ellipse cx="92" cy="466" rx="5" ry="2" fill="#ba8e66"/>
-                <ellipse cx="228" cy="480" rx="6" ry="2.2" fill="#ba8e66"/>
-                <ellipse cx="386" cy="462" rx="4.5" ry="1.8" fill="#ba8e66"/>
-                <ellipse cx="518" cy="484" rx="5.5" ry="2" fill="#ba8e66"/>
-                <ellipse cx="144" cy="474" rx="3.8" ry="1.8" transform="rotate(-14 144 474)" fill="#f8b29b"/>
-                <ellipse cx="302" cy="424" rx="3.4" ry="1.7" transform="rotate(18 302 424)" fill="#fff3c4"/>
-                <ellipse cx="446" cy="472" rx="3.6" ry="1.7" transform="rotate(-10 446 472)" fill="#f8b29b"/>
-              </g>
-              <!-- Grass verge tufts & tiny daisies -->
-              <g>
-                <path d="M44 401 q-4-9 -8-12 q6 2 9 9 q2-9 6-13 q-1 8 0 16 Z" fill="#4f7c38"/>
-                <circle cx="48" cy="390" r="3.4" fill="#fffdf6"/>
-                <circle cx="48" cy="390" r="1.4" fill="#f3b233"/>
-
-                <path d="M188 401 q-5-8 -9-10 q6 2 10 8 q3-8 7-11 q-2 7 0 13 Z" fill="#4f7c38"/>
-                <circle cx="196" cy="392" r="3.2" fill="#ffd86b"/>
-
-                <path d="M336 401 q-4-10 -9-12 q6 2 10 9 q2-10 7-13 q-2 8 0 16 Z" fill="#4f7c38"/>
-                <circle cx="332" cy="391" r="3.3" fill="#fffdf6"/>
-                <circle cx="332" cy="391" r="1.3" fill="#f3b233"/>
-
-                <path d="M498 401 q-5-9 -9-11 q6 2 10 9 q3-8 6-11 q-1 7 0 13 Z" fill="#4f7c38"/>
-                <circle cx="506" cy="392" r="3.1" fill="#f9a48c"/>
-              </g>
+            <g id="bcl-fg">
+              <path d="M-18 2 Q-15 -10 -8 -20 Q-8 -9 -4 2 Z" fill="#1C5056"/><path d="M-3 2 Q0 -14 6 -27 Q8 -10 7 2 Z" fill="#236269"/><path d="M8 2 Q15 -10 23 -14 Q21 -4 18 2 Z" fill="#1C5056"/>
+              <circle cx="-7" cy="-18" r="4.5" fill="#FFEBBF"/><circle cx="6" cy="-27" r="4.2" fill="#F28A63"/><circle cx="23" cy="-16" r="3.6" fill="#FFEBBF"/>
             </g>
-
-            <!-- Tile: Foreground Grass Blades & Wildflowers (800px) -->
-            <g id="tile-fg">
-              <path d="M24 530 q-6-22 -14-34 q14 10 18 28 q4-22 14-36 q-3 20 -2 42 Z" fill="#2d4f22"/>
-              <path d="M148 530 q-5-18 -12-26 q12 8 16 20 q4-18 12-28 q-3 16 -2 34 Z" fill="#3c662d"/>
-              <circle cx="152" cy="506" r="4" fill="#fff9e8"/>
-              <circle cx="152" cy="506" r="1.8" fill="#f0a830"/>
-              <path d="M322 530 q-7-24 -16-36 q15 11 20 30 q5-24 15-38 q-4 22 -2 44 Z" fill="#2b4c20"/>
-              <path d="M474 530 q-5-20 -11-28 q11 9 15 22 q4-18 11-28 q-3 17 -1 34 Z" fill="#3a632c"/>
-              <circle cx="482" cy="508" r="3.8" fill="#ffd968"/>
-              <path d="M642 530 q-6-22 -15-32 q14 10 18 26 q6-20 14-32 q-4 18 -2 38 Z" fill="#2d4f22"/>
-              <circle cx="654" cy="505" r="3.8" fill="#f7a48e"/>
+            <g id="bcl-meadow-tile">
+              <use href="#bcl-grass" transform="translate(58 451) scale(1.05)"/><use href="#bcl-daisy" transform="translate(166 452) scale(.94)"/><use href="#bcl-bush" transform="translate(286 452) scale(1.04)"/><use href="#bcl-coral-flower" transform="translate(402 452) scale(1.02)"/><use href="#bcl-grass" transform="translate(520 452) scale(.9)"/><use href="#bcl-daisy" transform="translate(642 451) scale(.76)"/><use href="#bcl-bush" transform="translate(772 452) scale(.86)"/><use href="#bcl-coral-flower" transform="translate(890 451) scale(.86)"/><use href="#bcl-grass" transform="translate(1002 452) scale(1.12)"/><use href="#bcl-daisy" transform="translate(1110 452) scale(1.02)"/><use href="#bcl-bush" transform="translate(1236 452) scale(1.02)"/><use href="#bcl-coral-flower" transform="translate(1350 452) scale(1.08)"/><use href="#bcl-daisy" transform="translate(1468 451) scale(.84)"/><use href="#bcl-grass" transform="translate(1562 452) scale(.98)"/>
             </g>
-
-            <!-- Reusable Main Wheel Spokes & Beads -->
-            <g id="wheel-core">
-              <!-- Tire outer tread -->
-              <circle cx="0" cy="0" r="47" fill="none" stroke="#352f3d" stroke-width="10"/>
-              <!-- Subtle tread blocks around tire -->
-              <circle cx="0" cy="0" r="51.5" fill="none" stroke="#241f2b" stroke-width="2.4" stroke-dasharray="4 7.5"/>
-              <!-- Cream whitewall -->
-              <circle cx="0" cy="0" r="40.5" fill="none" stroke="#f8efe1" stroke-width="5.2"/>
-              <!-- Teal alloy rim -->
-              <circle cx="0" cy="0" r="36.2" fill="none" stroke="#2f6f73" stroke-width="4.2"/>
-              <circle cx="0" cy="0" r="34.2" fill="none" stroke="#2a2433" stroke-width="1.2"/>
-              <!-- 12 radial spokes -->
-              <g stroke="#929fa8" stroke-width="1.5" stroke-linecap="round">
-                <line x1="0" y1="-34" x2="0" y2="34"/>
-                <line x1="-34" y1="0" x2="34" y2="0"/>
-                <line x1="-29.4" y1="-17" x2="29.4" y2="17"/>
-                <line x1="-17" y1="-29.4" x2="17" y2="29.4"/>
-                <line x1="17" y1="-29.4" x2="-17" y2="29.4"/>
-                <line x1="29.4" y1="-17" x2="-29.4" y2="17"/>
-              </g>
-              <!-- Valve stem -->
-              <rect x="-1.4" y="-34.5" width="2.8" height="6.5" rx="1" fill="#2a2433"/>
-              <!-- Colorful toddler spoke beads -->
-              <circle cx="15" cy="-26" r="3.3" fill="#f4b33f" stroke="#2a2433" stroke-width="1"/>
-              <circle cx="-27" cy="-15.5" r="3.3" fill="#ec6c58" stroke="#2a2433" stroke-width="1"/>
-              <circle cx="12" cy="21" r="3.3" fill="#6cc2c7" stroke="#2a2433" stroke-width="1"/>
-              <!-- Brass hub -->
-              <circle cx="0" cy="0" r="7.5" fill="#e8b35a" stroke="#2a2433" stroke-width="1.8"/>
-              <circle cx="0" cy="0" r="3" fill="#fff6e0"/>
+            <g id="bcl-road-tile">
+              <g fill="#FFF1D0" opacity=".88"><rect x="40" y="506" width="96" height="8" rx="4"/><rect x="240" y="506" width="96" height="8" rx="4"/><rect x="440" y="506" width="96" height="8" rx="4"/><rect x="640" y="506" width="96" height="8" rx="4"/><rect x="840" y="506" width="96" height="8" rx="4"/><rect x="1040" y="506" width="96" height="8" rx="4"/><rect x="1240" y="506" width="96" height="8" rx="4"/><rect x="1440" y="506" width="96" height="8" rx="4"/></g>
+              <g fill="#B97A61" opacity=".32"><ellipse cx="176" cy="482" rx="7" ry="3"/><ellipse cx="330" cy="493" rx="4" ry="2"/><ellipse cx="505" cy="477" rx="5" ry="2.3"/><ellipse cx="605" cy="521" rx="6" ry="2.5"/><ellipse cx="751" cy="490" rx="4" ry="2"/><ellipse cx="927" cy="480" rx="7" ry="2.8"/><ellipse cx="1090" cy="522" rx="5" ry="2.2"/><ellipse cx="1189" cy="491" rx="4.5" ry="2"/><ellipse cx="1324" cy="479" rx="6" ry="2.6"/><ellipse cx="1412" cy="520" rx="4" ry="2"/><ellipse cx="1530" cy="490" rx="5" ry="2.3"/></g>
+            </g>
+            <g id="bcl-wind-blade">
+              <path d="M882 244 L894 246 L915 289 L897 276 Z" fill="#FFF4D4" stroke="#2D2437" stroke-width="2.8" stroke-linejoin="round"/>
+              <path d="M892 255 L906 280 M897 257 L902 265" fill="none" stroke="#7BAFA4" stroke-width="2" stroke-linecap="round"/>
             </g>
           </defs>
 
-          <!-- 1. Sky & Sun -->
-          <rect x="0" y="0" width="1200" height="394" fill="url(#sky-grad)"/>
-          <g id="sun-group" transform="translate(132 84)">
-            <circle cx="0" cy="0" r="106" fill="url(#sun-glow)"/>
-            <g id="sun-rays" stroke="#ffe599" stroke-width="2.6" stroke-linecap="round" opacity="0.65">
-              <line x1="0" y1="-54" x2="0" y2="-45"/>
-              <line x1="0" y1="45" x2="0" y2="54"/>
-              <line x1="-54" y1="0" x2="-45" y2="0"/>
-              <line x1="45" y1="0" x2="54" y2="0"/>
-              <line x1="-38" y1="-38" x2="-31.8" y2="-31.8"/>
-              <line x1="31.8" y1="31.8" x2="38" y2="38"/>
-              <line x1="38" y1="-38" x2="31.8" y2="-31.8"/>
-              <line x1="-31.8" y1="31.8" x2="-38" y2="38"/>
-            </g>
-            <circle cx="0" cy="0" r="34" fill="#fff6cc"/>
+          <rect width="1200" height="530" fill="url(#bcl-sky-grad)"/>
+          <g transform="translate(-52 0)">
+          <circle cx="884" cy="108" r="92" fill="#FFE8A7" opacity=".32"/>
+          <g id="bcl-sun-rays" fill="none" stroke="#F5B65D" stroke-width="5" stroke-linecap="round">
+            <line x1="884" y1="25" x2="884" y2="38"/><line x1="884" y1="25" x2="884" y2="38" transform="rotate(30 884 108)"/><line x1="884" y1="25" x2="884" y2="38" transform="rotate(60 884 108)"/><line x1="884" y1="25" x2="884" y2="38" transform="rotate(90 884 108)"/><line x1="884" y1="25" x2="884" y2="38" transform="rotate(120 884 108)"/><line x1="884" y1="25" x2="884" y2="38" transform="rotate(150 884 108)"/><line x1="884" y1="25" x2="884" y2="38" transform="rotate(180 884 108)"/><line x1="884" y1="25" x2="884" y2="38" transform="rotate(210 884 108)"/><line x1="884" y1="25" x2="884" y2="38" transform="rotate(240 884 108)"/><line x1="884" y1="25" x2="884" y2="38" transform="rotate(270 884 108)"/><line x1="884" y1="25" x2="884" y2="38" transform="rotate(300 884 108)"/><line x1="884" y1="25" x2="884" y2="38" transform="rotate(330 884 108)"/>
+          </g>
+          <circle cx="884" cy="108" r="56" fill="#FFF1AD"/>
+          <path d="M849 92 A43 43 0 0 1 891 68" fill="none" stroke="#FFF9D9" stroke-width="5" stroke-linecap="round" opacity=".9"/>
           </g>
 
-          <!-- 2. Parallax Clouds -->
-          <g id="layer-clouds">
-            <use href="#tile-clouds" x="0"/>
-            <use href="#tile-clouds" x="1200"/>
+          <g id="bcl-cloud-a" transform="translate(360 84)">
+            <path d="M-64 24 C-91 24 -93 -8 -62 -12 C-56 -43 -15 -52 5 -28 C28 -57 75 -43 71 -10 C100 -12 104 22 73 24 Z" fill="#FFF8E9"/>
+            <path d="M-62 23 H73 C70 17 62 15 51 16 C35 18 18 18 4 17 C-18 15 -44 17 -62 23 Z" fill="#F8DDC3" opacity=".8"/>
+          </g>
+          <g id="bcl-cloud-b" transform="translate(650 145) scale(.72)">
+            <path d="M-64 24 C-91 24 -93 -8 -62 -12 C-56 -43 -15 -52 5 -28 C28 -57 75 -43 71 -10 C100 -12 104 22 73 24 Z" fill="#FFF8E9"/>
+          </g>
+          <g id="bcl-cloud-c" transform="translate(1020 76) scale(.88)">
+            <path d="M-64 24 C-91 24 -93 -8 -62 -12 C-56 -43 -15 -52 5 -28 C28 -57 75 -43 71 -10 C100 -12 104 22 73 24 Z" fill="#FFF8E9"/>
+            <path d="M-62 23 H73 C70 17 62 15 51 16 C35 18 18 18 4 17 C-18 15 -44 17 -62 23 Z" fill="#F8DDC3" opacity=".8"/>
+          </g>
+          <g id="bcl-bird-a" fill="none" stroke="#2D2437" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M-12 0 Q-5 -8 0 0 Q5 -8 12 0"/></g>
+          <g id="bcl-bird-b" fill="none" stroke="#2D2437" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M-12 0 Q-5 -8 0 0 Q5 -8 12 0"/></g>
+
+          <path d="M0 338 C100 292 205 287 314 326 C420 292 515 300 622 342 C745 304 858 298 970 333 C1060 311 1140 316 1200 334 L1200 470 L0 470 Z" fill="#9FD3C6" stroke="#2D2437" stroke-width="4"/>
+          <g id="bcl-windmill" transform="translate(-24 0)">
+            <path d="M870 327 L875 253 L890 253 L895 327 Z" fill="#F8E6C3" stroke="#2D2437" stroke-width="3.5" stroke-linejoin="round"/>
+            <path d="M869 254 L882 231 L896 254 Z" fill="#D96B57" stroke="#2D2437" stroke-width="3.5" stroke-linejoin="round"/>
+            <path d="M878 327 V316 Q882 311 886 316 V327 Z" fill="#D96B57" stroke="#2D2437" stroke-width="2.5"/>
+            <circle cx="882.5" cy="278" r="4.5" fill="#4B9A90" stroke="#2D2437" stroke-width="2"/>
+            <g id="bcl-windmill-blades">
+              <use href="#bcl-wind-blade"/><use href="#bcl-wind-blade" transform="rotate(90 882 248)"/><use href="#bcl-wind-blade" transform="rotate(180 882 248)"/><use href="#bcl-wind-blade" transform="rotate(270 882 248)"/>
+            </g>
+            <circle cx="882" cy="248" r="5" fill="#D96B57" stroke="#2D2437" stroke-width="2.5"/>
           </g>
 
-          <!-- 3. Parallax Distant Hills -->
-          <g id="layer-far">
-            <use href="#tile-far-hills" x="0"/>
-            <use href="#tile-far-hills" x="1200"/>
+          <path d="M0 405 C125 350 240 352 352 398 C480 346 610 354 728 399 C850 352 965 354 1080 391 C1130 376 1170 379 1200 392 L1200 500 L0 500 Z" fill="#438F86" stroke="#2D2437" stroke-width="4"/>
+          <g fill="none" stroke="#78B9A8" stroke-width="5" stroke-linecap="round" opacity=".55"><path d="M86 392 C134 369 190 362 238 372"/><path d="M508 382 C568 362 648 366 708 388"/><path d="M900 386 C955 366 1015 364 1062 380"/></g>
+          <g id="bcl-meadow-scroll">
+            <use href="#bcl-meadow-tile"/><use href="#bcl-meadow-tile" transform="translate(1600 0)"/><use href="#bcl-meadow-tile" transform="translate(-1600 0)"/>
+          </g>
+          <path d="M0 454 C180 447 330 451 520 455 C760 460 980 448 1200 451 L1200 530 L0 530 Z" fill="url(#bcl-road-grad)" stroke="#2D2437" stroke-width="4"/>
+          <g clip-path="url(#bcl-road-clip)">
+            <g id="bcl-road-scroll"><use href="#bcl-road-tile"/><use href="#bcl-road-tile" transform="translate(1600 0)"/><use href="#bcl-road-tile" transform="translate(-1600 0)"/></g>
+          </g>
+          <g id="bcl-fore-scroll" opacity=".92">
+            <g id="bcl-fore-tile"><use href="#bcl-fg" transform="translate(72 536)"/><use href="#bcl-fg" transform="translate(254 539) scale(.78)"/><use href="#bcl-fg" transform="translate(420 536) scale(1.08)"/><use href="#bcl-fg" transform="translate(610 539) scale(.72)"/><use href="#bcl-fg" transform="translate(792 536) scale(.96)"/><use href="#bcl-fg" transform="translate(970 539) scale(.82)"/><use href="#bcl-fg" transform="translate(1150 536) scale(1.04)"/><use href="#bcl-fg" transform="translate(1332 539) scale(.74)"/><use href="#bcl-fg" transform="translate(1494 536) scale(.92)"/></g>
+            <use href="#bcl-fore-tile" transform="translate(1600 0)"/><use href="#bcl-fore-tile" transform="translate(-1600 0)"/>
+          </g>
+          <ellipse id="bcl-bike-shadow" cx="604" cy="486" rx="172" ry="15" fill="#6F3F3B" opacity=".24"/>
+          <g id="bcl-crank-far" transform="rotate(180 594 423)" fill="none" stroke-linecap="round">
+            <line x1="594" y1="423" x2="617" y2="423" stroke="#2D2437" stroke-width="9"/><line x1="594" y1="423" x2="617" y2="423" stroke="#A34B43" stroke-width="4"/>
+          </g>
+          <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+            <path id="bcl-far-leg-edge" d="M570 329 L591 377 L571 415" stroke="#2D2437" stroke-width="28"/>
+            <path id="bcl-far-leg-fill" d="M570 329 L591 377 L571 415" stroke="#207672" stroke-width="20"/>
+            <path id="bcl-far-sock-edge" d="M576 396 L571 415" stroke="#2D2437" stroke-width="27"/>
+            <path id="bcl-far-sock-fill" d="M576 396 L571 415" stroke="#FFE4A4" stroke-width="18.4"/>
+          </g>
+          <g id="bcl-pedal-far" transform="translate(571 423)">
+            <rect x="-14" y="-3.5" width="28" height="7" rx="3.5" fill="#2D2437"/><rect x="-10" y="-1" width="20" height="2" rx="1" fill="#FFD68A"/>
+          </g>
+          <g id="bcl-foot-far" transform="translate(571 415) rotate(4)">
+            <path d="M-15 -9 C-8 -15 7 -15 12 -7 L14 -1 C22 -1 28 1 29 5 C28 10 18 11 -12 10 C-18 8 -20 1 -15 -9 Z" fill="#733642" stroke="#2D2437" stroke-width="4" stroke-linejoin="round"/>
+            <path d="M-13 8 Q5 11 26 7" fill="none" stroke="#E4B57B" stroke-width="3.2" stroke-linecap="round"/>
           </g>
 
-          <!-- 4. Parallax Midground Park -->
-          <g id="layer-mid">
-            <use href="#tile-mid-park" x="0"/>
-            <use href="#tile-mid-park" x="1200"/>
+          <g id="bcl-rear-wheel">
+            <circle cx="500" cy="422" r="57" fill="none" stroke="#2D2437" stroke-width="12"/>
+            <circle cx="500" cy="422" r="63" fill="none" stroke="#FFD68A" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="4 15.8"/>
+            <circle cx="500" cy="422" r="49" fill="none" stroke="#FFF0C9" stroke-width="4"/>
+            <g stroke="#8D6B69" stroke-width="2.4" stroke-linecap="round">
+              <line x1="451" y1="422" x2="549" y2="422"/><line x1="457.6" y1="446.5" x2="542.4" y2="397.5"/><line x1="475.5" y1="464.4" x2="524.5" y2="379.6"/><line x1="500" y1="471" x2="500" y2="373"/><line x1="475.5" y1="379.6" x2="524.5" y2="464.4"/><line x1="457.6" y1="397.5" x2="542.4" y2="446.5"/>
+            </g>
+            <circle cx="500" cy="422" r="10" fill="#E45D4D" stroke="#2D2437" stroke-width="4"/><circle cx="500" cy="422" r="3.2" fill="#FFE7A8"/>
+          </g>
+          <g id="bcl-front-wheel">
+            <circle cx="710" cy="422" r="57" fill="none" stroke="#2D2437" stroke-width="12"/>
+            <circle cx="710" cy="422" r="63" fill="none" stroke="#FFD68A" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="4 15.8"/>
+            <circle cx="710" cy="422" r="49" fill="none" stroke="#FFF0C9" stroke-width="4"/>
+            <g stroke="#8D6B69" stroke-width="2.4" stroke-linecap="round">
+              <line x1="661" y1="422" x2="759" y2="422"/><line x1="667.6" y1="446.5" x2="752.4" y2="397.5"/><line x1="685.5" y1="464.4" x2="734.5" y2="379.6"/><line x1="710" y1="471" x2="710" y2="373"/><line x1="685.5" y1="379.6" x2="734.5" y2="464.4"/><line x1="667.6" y1="397.5" x2="752.4" y2="446.5"/>
+            </g>
+            <circle cx="710" cy="422" r="10" fill="#E45D4D" stroke="#2D2437" stroke-width="4"/><circle cx="710" cy="422" r="3.2" fill="#FFE7A8"/>
+          </g>
+          <g fill="none" stroke-linecap="round">
+            <path d="M434.2 398.1 A70 70 0 0 1 557.3 381.9" stroke="#2D2437" stroke-width="12"/><path d="M434.2 398.1 A70 70 0 0 1 557.3 381.9" stroke="#F2B84B" stroke-width="6.2"/>
+            <path d="M652.7 381.9 A70 70 0 0 1 774.4 394.6" stroke="#2D2437" stroke-width="12"/><path d="M652.7 381.9 A70 70 0 0 1 774.4 394.6" stroke="#F2B84B" stroke-width="6.2"/>
           </g>
 
-          <!-- 5. Parallax White Picket Fence -->
-          <g id="layer-fence">
-            <use href="#tile-fence" x="0"/>
-            <use href="#tile-fence" x="600"/>
-            <use href="#tile-fence" x="1200"/>
+          <path d="M594 405 L500 414 M594 441 L500 430" fill="none" stroke="#2D2437" stroke-width="3" stroke-dasharray="4 3" stroke-linecap="round" opacity=".65"/>
+          <g id="bcl-frame" fill="none" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M500 422 L594 423 M500 422 L553 351 M594 423 L550 337 M594 423 L684 363 M558 351 C600 368 644 367 674 343 M667 333 L687 365 M687 364 C698 386 705 406 710 422" stroke="#2D2437" stroke-width="13.5"/>
+            <path d="M500 422 L594 423 M500 422 L553 351 M594 423 L550 337 M594 423 L684 363 M558 351 C600 368 644 367 674 343 M667 333 L687 365 M687 364 C698 386 705 406 710 422" stroke="#E45D4D" stroke-width="7.4"/>
+            <path d="M600 419 L676 367 M565 350 C602 364 638 363 666 348" stroke="#FF917A" stroke-width="2.4" opacity=".9"/>
+            <path d="M550 345 L550 329" stroke="#2D2437" stroke-width="7"/><path d="M550 345 L550 329" stroke="#FFE3A8" stroke-width="3"/>
+            <path d="M667 335 L661 302" stroke="#2D2437" stroke-width="10"/><path d="M667 335 L661 302" stroke="#FFE3A8" stroke-width="4.8"/>
+            <path d="M648 291 C657 303 672 302 686 291" stroke="#2D2437" stroke-width="12"/><path d="M648 291 C657 303 672 302 686 291" stroke="#FFE3A8" stroke-width="6"/>
+            <path d="M645 291 L651 294 M683 294 L689 289" stroke="#2D2437" stroke-width="9"/>
+          </g>
+          <circle cx="671" cy="300" r="5.5" fill="#F4BF4F" stroke="#2D2437" stroke-width="3"/><circle cx="669.5" cy="298.5" r="1.5" fill="#FFF5C7"/>
+          <path d="M527 335 C535 326 563 325 590 334 C590 343 577 348 553 345 C538 344 530 341 527 335 Z" fill="#87483E" stroke="#2D2437" stroke-width="4.5" stroke-linejoin="round"/>
+          <path d="M537 333 C550 330 567 331 579 335" fill="none" stroke="#D99A69" stroke-width="2.8" stroke-linecap="round"/>
+
+          <g id="bcl-bottles">
+            <path d="M746 284 H757 V296 C757 301 766 303 766 312 V335 H737 V312 C737 303 746 301 746 296 Z" fill="#FFE8B5" stroke="#2D2437" stroke-width="4" stroke-linejoin="round"/>
+            <rect x="744" y="279" width="15" height="7.5" rx="3.3" fill="#2E9691" stroke="#2D2437" stroke-width="3"/>
+            <rect x="742" y="304" width="19" height="10" rx="2.5" fill="#E86C55"/>
+            <path d="M744 306 V327" fill="none" stroke="#FFFDF4" stroke-width="2.4" stroke-linecap="round" opacity=".8"/>
+            <path d="M720 286 H731 V298 C731 303 740 305 740 314 V335 H711 V314 C711 305 720 303 720 298 Z" fill="#FFF8E3" stroke="#2D2437" stroke-width="4" stroke-linejoin="round"/>
+            <rect x="718" y="281" width="15" height="7.5" rx="3.3" fill="#E86C55" stroke="#2D2437" stroke-width="3"/>
+            <rect x="715" y="304" width="21" height="10" rx="2.5" fill="#2E9691"/>
+            <path d="M718 302 V327" fill="none" stroke="#FFFDF4" stroke-width="2.4" stroke-linecap="round" opacity=".9"/>
+          </g>
+          <path d="M712 324 H770 L760 366 Q741 373 722 366 Z" fill="#E8A65B" stroke="#2D2437" stroke-width="4.5" stroke-linejoin="round"/>
+          <path d="M720 335 H764 M717 348 H762 M722 360 H758 M728 326 L731 366 M741 326 L741 368 M754 326 L751 366" fill="none" stroke="#9A5C35" stroke-width="2.4" stroke-linecap="round" opacity=".72"/>
+          <rect x="708" y="315" width="66" height="11" rx="5.5" fill="#F6C77C" stroke="#2D2437" stroke-width="4.5"/>
+          <path d="M717 318 H754" fill="none" stroke="#FFE7B1" stroke-width="2.4" stroke-linecap="round"/>
+
+          <g id="bcl-chainring" transform="rotate(0 594 423)">
+            <circle cx="594" cy="423" r="17" fill="#F2B84B" stroke="#2D2437" stroke-width="5"/>
+            <g fill="none" stroke="#9B5D2B" stroke-width="3" stroke-linecap="round"><path d="M594 414 V420 M594 426 V432 M585 423 H591 M597 423 H603 M588 417 L592 421 M596 425 L600 429 M600 417 L596 421 M592 425 L588 429"/></g>
+            <circle cx="594" cy="423" r="5.5" fill="#E45D4D" stroke="#2D2437" stroke-width="3"/>
+          </g>
+          <g id="bcl-crank-near" transform="rotate(0 594 423)" fill="none" stroke-linecap="round">
+            <line x1="594" y1="423" x2="617" y2="423" stroke="#2D2437" stroke-width="9"/><line x1="594" y1="423" x2="617" y2="423" stroke="#F6C77C" stroke-width="4.2"/>
+          </g>
+          <g id="bcl-pedal-near" transform="translate(617 423)">
+            <rect x="-14" y="-3.5" width="28" height="7" rx="3.5" fill="#2D2437"/><rect x="-10" y="-1" width="20" height="2" rx="1" fill="#FFD68A"/>
+          </g>
+          <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+            <path id="bcl-near-leg-edge" d="M558 332 L595 376 L617 415" stroke="#2D2437" stroke-width="28"/>
+            <path id="bcl-near-leg-fill" d="M558 332 L595 376 L617 415" stroke="#2A928E" stroke-width="20"/>
+            <path id="bcl-near-sock-edge" d="M612 396 L617 415" stroke="#2D2437" stroke-width="27"/>
+            <path id="bcl-near-sock-fill" d="M612 396 L617 415" stroke="#FFE4A4" stroke-width="18.4"/>
+          </g>
+          <g id="bcl-foot-near" transform="translate(617 415) rotate(4)">
+            <path d="M-15 -9 C-8 -15 7 -15 12 -7 L14 -1 C22 -1 28 1 29 5 C28 10 18 11 -12 10 C-18 8 -20 1 -15 -9 Z" fill="#994455" stroke="#2D2437" stroke-width="4" stroke-linejoin="round"/>
+            <path d="M-13 8 Q5 11 26 7" fill="none" stroke="#FFE3A1" stroke-width="3.2" stroke-linecap="round"/>
+          </g>
+          <g id="bcl-far-arm" fill="none" stroke-linecap="round" stroke-linejoin="round">
+            <path id="bcl-far-upper-edge" d="M599 291 Q620 310 632 311" stroke="#2D2437" stroke-width="24"/>
+            <path id="bcl-far-upper" d="M599 291 Q620 310 632 311" stroke="#1F7B78" stroke-width="15"/>
+            <path id="bcl-far-fore-edge" d="M632 311 L669 296" stroke="#2D2437" stroke-width="19"/>
+            <path id="bcl-far-fore" d="M632 311 L669 296" stroke="#E6AD90" stroke-width="11"/>
+          </g>
+          <g id="bcl-far-cuff" transform="translate(632 311)"><circle r="9" fill="#E8BD7B" stroke="#2D2437" stroke-width="3"/></g>
+          <g id="bcl-far-hand" transform="translate(669 296)"><circle r="7.5" fill="#EAB392" stroke="#2D2437" stroke-width="3.6"/></g>
+
+          <path id="bcl-scarf-b" d="M578 287 C558 289 539 276 515 290 L512 281 C538 267 562 275 582 279 Z" fill="#F28A63" stroke="#2D2437" stroke-width="4.2" stroke-linejoin="round"/>
+          <path id="bcl-scarf-a" d="M582 280 C560 272 541 252 508 263 L502 254 C536 241 562 251 585 273 Z" fill="#E45D4D" stroke="#2D2437" stroke-width="4.2" stroke-linejoin="round"/>
+
+          <g id="bcl-rider-body">
+            <path d="M548 333 C538 312 548 284 574 273 C592 266 614 270 624 285 C632 299 625 317 610 333 C589 348 560 349 548 333 Z" fill="#2A928E"/>
+            <g clip-path="url(#bcl-torso-clip)" fill="none" stroke="#FFE9B1" stroke-width="5" opacity=".88">
+              <path d="M562 267 C551 290 551 319 566 351"/><path d="M584 265 C570 291 570 324 586 352"/><path d="M606 267 C592 292 590 322 604 347"/><path d="M624 278 C616 295 610 314 598 342"/>
+            </g>
+            <path d="M548 333 C538 312 548 284 574 273 C592 266 614 270 624 285 C632 299 625 317 610 333 C589 348 560 349 548 333 Z" fill="none" stroke="#2D2437" stroke-width="5" stroke-linejoin="round"/>
+
+            <ellipse cx="560" cy="237" rx="11.5" ry="14.5" fill="#F4C09F" stroke="#2D2437" stroke-width="4.5"/>
+            <path d="M559 232 Q566 234 562 243" fill="none" stroke="#D98478" stroke-width="3" stroke-linecap="round"/>
+            <ellipse cx="608" cy="228" rx="52" ry="50" fill="#F7C6A3" stroke="#2D2437" stroke-width="5"/>
+            <path d="M580 207 C583 222 597 222 598 210 M599 208 C606 220 619 220 623 208 M624 208 C634 218 646 216 651 206" fill="none" stroke="#6D3A2F" stroke-width="8" stroke-linecap="round"/>
+            <path d="M572 214 C558 230 574 244 582 233 C586 227 582 223 578 226" fill="none" stroke="#6D3A2F" stroke-width="7" stroke-linecap="round"/>
+            <ellipse cx="590" cy="250" rx="13" ry="10" fill="#F38B84" opacity=".72"/><ellipse cx="639" cy="248" rx="7" ry="6" fill="#F38B84" opacity=".55"/>
+            <g fill="#D26F6B"><circle cx="583" cy="249" r="1.6"/><circle cx="589" cy="253" r="1.5"/><circle cx="595" cy="249" r="1.4"/></g>
+            <g id="bcl-eye-near" transform="translate(606 230)"><ellipse rx="8" ry="10" fill="#FFFDF4" stroke="#2D2437" stroke-width="2.8"/><circle cx="2" cy="1" r="5" fill="#4A2B29"/><circle cx="3.6" cy="-1.5" r="1.7" fill="#FFFFFF"/></g>
+            <g id="bcl-eye-far" transform="translate(637 228)"><ellipse rx="6.3" ry="8.6" fill="#FFFDF4" stroke="#2D2437" stroke-width="2.6"/><circle cx="1.6" cy=".8" r="4" fill="#4A2B29"/><circle cx="2.8" cy="-1.2" r="1.4" fill="#FFFFFF"/></g>
+            <g fill="none" stroke="#6D3A2F" stroke-width="3.2" stroke-linecap="round"><path d="M596 214 Q605 209 614 213"/><path d="M630 212 Q637 208 644 213"/></g>
+            <ellipse cx="628" cy="243" rx="5.2" ry="4.2" fill="#F2A58D" stroke="#2D2437" stroke-width="3"/>
+            <path d="M613 255 Q624 259 639 255 Q636 270 624 270 Q616 267 613 255 Z" fill="#7D3641" stroke="#2D2437" stroke-width="3.2" stroke-linejoin="round"/>
+            <path d="M620 265 Q625 259 631 266 Q627 271 622 269 Z" fill="#F28D95"/>
+
+            <path d="M555 218 C548 174 586 151 628 158 C661 163 678 190 666 220 C650 205 630 198 609 199 C588 199 568 206 555 218 Z" fill="#F3B94C" stroke="#2D2437" stroke-width="5" stroke-linejoin="round"/>
+            <g fill="none" stroke="#C1852F" stroke-width="3" stroke-linecap="round" opacity=".88"><path d="M607 164 C590 175 575 191 572 207"/><path d="M611 164 C628 177 643 191 651 210"/></g>
+            <g fill="#FFF4D2"><circle cx="591" cy="173" r="2.8"/><circle cx="595.5" cy="177" r="2.8"/><circle cx="593" cy="182" r="2.8"/><circle cx="587.5" cy="182" r="2.8"/><circle cx="585.5" cy="177" r="2.8"/></g>
+            <circle cx="591" cy="178" r="2.5" fill="#2A928E"/>
+            <path d="M555 218 C574 198 614 187 641 194 C657 198 666 208 666 220 C652 207 633 200 610 200 C586 201 567 209 555 218 Z" fill="#FFD979" stroke="#2D2437" stroke-width="4.5" stroke-linejoin="round"/>
+            <circle cx="608" cy="153" r="9" fill="#E45D4D" stroke="#2D2437" stroke-width="4"/><circle cx="621" cy="155" r="6.5" fill="#E45D4D" stroke="#2D2437" stroke-width="3.8"/>
+
+            <path d="M576 271 C590 286 613 288 632 279 L637 290 C620 302 590 301 572 284 Z" fill="#E45D4D" stroke="#2D2437" stroke-width="4.5" stroke-linejoin="round"/>
+            <g fill="#FFE8B3"><circle cx="590" cy="289" r="2.4"/><circle cx="607" cy="292" r="2.4"/><circle cx="622" cy="289" r="2.1"/></g>
           </g>
 
-          <!-- 6. Static Roadway Base & Grass Strips -->
-          <rect x="0" y="384" width="1200" height="20" fill="url(#verge-grad)"/>
-          <rect x="0" y="403" width="1200" height="10" fill="#efe2ce"/>
-          <line x1="0" y1="403" x2="1200" y2="403" stroke="#cbb292" stroke-width="1.5"/>
-          <line x1="0" y1="413" x2="1200" y2="413" stroke="#b79674" stroke-width="1.8"/>
-          <rect x="0" y="413" width="1200" height="86" fill="url(#road-grad)"/>
-          <line x1="0" y1="497" x2="1200" y2="497" stroke="#9e7a56" stroke-width="2"/>
-          <rect x="0" y="497" width="1200" height="33" fill="url(#fg-grass-grad)"/>
-
-          <!-- 7. Scrolling Roadway Details -->
-          <g id="layer-road">
-            <use href="#tile-road" x="0"/>
-            <use href="#tile-road" x="600"/>
-            <use href="#tile-road" x="1200"/>
+          <g id="bcl-near-arm" fill="none" stroke-linecap="round" stroke-linejoin="round">
+            <path id="bcl-near-upper-edge" d="M613 290 Q634 308 641 311" stroke="#2D2437" stroke-width="25"/>
+            <path id="bcl-near-upper" d="M613 290 Q634 308 641 311" stroke="#2A928E" stroke-width="16"/>
+            <path id="bcl-near-fore-edge" d="M641 311 L679 295" stroke="#2D2437" stroke-width="20"/>
+            <path id="bcl-near-fore" d="M641 311 L679 295" stroke="#F7C6A3" stroke-width="11.8"/>
           </g>
-
-          <!-- 8. Ground Shadow under Bike & Rider -->
-          <g id="bike-shadow" transform="translate(592 459)">
-            <ellipse cx="0" cy="0" rx="164" ry="12" fill="#6f4f38" opacity="0.26"/>
-            <ellipse cx="-134" cy="0" rx="22" ry="5" fill="#513929" opacity="0.28"/>
-            <ellipse cx="-96" cy="0" rx="44" ry="7.5" fill="#513929" opacity="0.32"/>
-            <ellipse cx="112" cy="0" rx="44" ry="7.5" fill="#513929" opacity="0.32"/>
-          </g>
-
-          <!-- 9. Playful Dust Puffs behind Rear Wheel -->
-          <g id="dust-puffs" fill="#fff7ea">
-            <circle id="dust-0" cx="430" cy="452" r="5" opacity="0"/>
-            <circle id="dust-1" cx="430" cy="452" r="5" opacity="0"/>
-            <circle id="dust-2" cx="430" cy="452" r="5" opacity="0"/>
-            <circle id="dust-3" cx="430" cy="452" r="5" opacity="0"/>
-          </g>
-
-          <!-- 10. HERO: Toddler + Vintage Mini Bicycle -->
-          <g id="bike-bounce">
-            <!-- 10a. Far-side Training Wheel (subtle depth) -->
-            <g opacity="0.88">
-              <line x1="496" y1="404" x2="465" y2="430" stroke="#7d868f" stroke-width="5.5" stroke-linecap="round"/>
-              <g id="tw-far-spin" transform="translate(465 430)">
-                <circle cx="0" cy="0" r="17.5" fill="#ded4c5" stroke="#2d2734" stroke-width="5"/>
-                <line x1="-12" y1="0" x2="12" y2="0" stroke="#6c757e" stroke-width="2"/>
-                <line x1="0" y1="-12" x2="0" y2="12" stroke="#6c757e" stroke-width="2"/>
-                <circle cx="0" cy="0" r="4" fill="#8b949d"/>
-              </g>
-            </g>
-
-            <!-- 10b. Far Handlebar & Far Baby Arm -->
-            <path d="M660 267 Q664 261 651 264" fill="none" stroke="#9aa6af" stroke-width="5.5" stroke-linecap="round"/>
-            <path d="M656 263 L647 265" fill="none" stroke="#b37743" stroke-width="8.5" stroke-linecap="round"/>
-            <g id="arm-far-group">
-              <path id="arm-far-sleeve" d="M574 235 L612 264 L648 265" fill="none" stroke="#ebdfc9" stroke-width="19" stroke-linecap="round" stroke-linejoin="round"/>
-              <path id="arm-far-outline" d="M574 235 L612 264 L648 265" fill="none" stroke="#2a2433" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0"/>
-              <path id="arm-far-stripe" d="M574 235 L612 264 L648 265" fill="none" stroke="#d5943c" stroke-width="17" stroke-dasharray="4 7" stroke-linecap="butt" stroke-linejoin="round"/>
-              <!-- Far chubby hand on grip -->
-              <circle cx="649" cy="265" r="8.5" fill="#eec098" stroke="#2a2433" stroke-width="2"/>
-            </g>
-
-            <!-- 10c. Far Crank, Far Baby Leg & Far Sneaker -->
-            <line id="crank-far" x1="576" y1="406" x2="548" y2="406" stroke="#8b949d" stroke-width="6.5" stroke-linecap="round"/>
-            <g id="leg-far">
-              <path id="leg-far-path" d="M555 297 L585 352 L548 392" fill="none" stroke="url(#overall-far-grad)" stroke-width="25" stroke-linecap="round" stroke-linejoin="round"/>
-              <path id="leg-far-ink" d="M555 297 L585 352 L548 392" fill="none" stroke="#2a2433" stroke-width="29" stroke-linecap="round" stroke-linejoin="round"/>
-              <path id="leg-far-fill" d="M555 297 L585 352 L548 392" fill="none" stroke="url(#overall-far-grad)" stroke-width="24.5" stroke-linecap="round" stroke-linejoin="round"/>
-              <!-- Far baby sneaker -->
-              <g id="foot-far">
-                <path d="M-12 -10 C-14 2 -12 8 -6 9 L19 9 C24 9 25 3 22 -1 C17 -6 10 -7 5 -11 Z" fill="#c74b3d" stroke="#2a2433" stroke-width="2" stroke-linejoin="round"/>
-                <path d="M13 -2 C19 -2 24 2 23 7 L14 7 Z" fill="#f2e9da"/>
-                <rect x="-12" y="6" width="35" height="4.5" rx="2" fill="#ece2d1" stroke="#2a2433" stroke-width="1.6"/>
-              </g>
-            </g>
-            <rect id="pedal-far" x="-11" y="-3" width="22" height="6" rx="2.5" fill="#46404f" stroke="#2a2433" stroke-width="1.6"/>
-
-            <!-- 10d. Rear & Front Main Wheels -->
-            <g id="wheel-rear" transform="translate(496 404)">
-              <use href="#wheel-core"/>
-            </g>
-            <g id="wheel-front" transform="translate(704 404)">
-              <use href="#wheel-core"/>
-            </g>
-
-            <!-- 10e. Fenders (Mudguards) -->
-            <g fill="none" stroke-linecap="round">
-              <!-- Rear fender -->
-              <path d="M442 396 A57 57 0 0 1 536 358" stroke="#2a2433" stroke-width="12"/>
-              <path d="M442 396 A57 57 0 0 1 536 358" stroke="#faf1e2" stroke-width="8"/>
-              <path d="M444 395 A57 57 0 0 1 534 359" stroke="#e15a45" stroke-width="2"/>
-              <!-- Front fender -->
-              <path d="M668 358 A57 57 0 0 1 756 382" stroke="#2a2433" stroke-width="12"/>
-              <path d="M668 358 A57 57 0 0 1 756 382" stroke="#faf1e2" stroke-width="8"/>
-              <path d="M670 359 A57 57 0 0 1 754 381" stroke="#e15a45" stroke-width="2"/>
-            </g>
-
-            <!-- 10f. Chain & Rear Cog -->
-            <circle cx="496" cy="404" r="10.5" fill="#6c757e" stroke="#2a2433" stroke-width="1.8"/>
-            <line id="chain-upper" x1="496" y1="394" x2="576" y2="390" stroke="#3c3745" stroke-width="3.4" stroke-dasharray="5 3.5"/>
-            <line id="chain-lower" x1="576" y1="422" x2="496" y2="414" stroke="#3c3745" stroke-width="3.4" stroke-dasharray="5 3.5"/>
-
-            <!-- 10g. Vintage Toddler Bike Frame -->
-            <g stroke-linecap="round" stroke-linejoin="round">
-              <!-- Frame dark ink outer stroke -->
-              <g fill="none" stroke="#2a2433" stroke-width="13.5">
-                <line x1="496" y1="404" x2="576" y2="406"/>
-                <line x1="496" y1="404" x2="546" y2="332"/>
-                <line x1="576" y1="406" x2="542" y2="322"/>
-                <path d="M672 328 Q630 388 576 406"/>
-                <path d="M664 316 Q618 354 550 348"/>
-                <line x1="666" y1="302" x2="677" y2="340"/>
-                <path d="M676 336 Q689 370 704 404"/>
-              </g>
-              <!-- Frame coral-red painted tubes -->
-              <g fill="none" stroke="url(#frame-grad)" stroke-width="9">
-                <line x1="496" y1="404" x2="576" y2="406"/>
-                <line x1="496" y1="404" x2="546" y2="332"/>
-                <line x1="576" y1="406" x2="542" y2="322"/>
-                <path d="M672 328 Q630 388 576 406"/>
-                <path d="M664 316 Q618 354 550 348"/>
-                <line x1="666" y1="302" x2="677" y2="340"/>
-                <path d="M676 336 Q689 370 704 404"/>
-              </g>
-              <!-- Crisp cream highlight pinstripes on frame -->
-              <g fill="none" stroke="#ffd4c4" stroke-width="1.8" opacity="0.72">
-                <line x1="572" y1="398" x2="544" y2="328"/>
-                <path d="M668 326 Q629 384 579 402"/>
-                <path d="M661 314 Q618 350 554 345"/>
-              </g>
-              <!-- Chrome seatpost & head-tube collar -->
-              <line x1="542" y1="322" x2="537" y2="309" stroke="#2a2433" stroke-width="9"/>
-              <line x1="542" y1="322" x2="537" y2="309" stroke="#dce3e8" stroke-width="5"/>
-              <!-- Chrome handlebar stem -->
-              <path d="M667 302 L659 266" fill="none" stroke="#2a2433" stroke-width="9.5"/>
-              <path d="M667 302 L659 266" fill="none" stroke="#e4eaee" stroke-width="5.5"/>
-            </g>
-
-            <!-- 10h. Cream Vintage Chain Guard -->
-            <g>
-              <path d="M495 391 L577 386 A20 20 0 1 1 577 426 L495 415 A12 12 0 0 1 495 391 Z" fill="#faf1e1" stroke="#2a2433" stroke-width="2.2"/>
-              <path d="M500 398 L572 396" stroke="#2f6f73" stroke-width="3.2" stroke-linecap="round"/>
-              <circle cx="576" cy="406" r="12.5" fill="#f3dfc0" stroke="#2a2433" stroke-width="1.6"/>
-              <polygon points="576,399 578,403.5 583,404 579.2,407.2 580.4,412 576,409.4 571.6,412 572.8,407.2 569,404 574,403.5" fill="#e25d47"/>
-            </g>
-
-            <!-- 10i. Cushioned Leather Saddle with Springs -->
-            <g>
-              <path d="M521 314 q4 6 0 10 M531 314 q4 6 0 10" fill="none" stroke="#5d6670" stroke-width="2.4" stroke-linecap="round"/>
-              <path d="M510 305 C512 296 528 296 544 300 C556 303 565 304 565 310 C565 316 551 316 534 316 C518 316 508 313 510 305 Z" fill="url(#saddle-grad)" stroke="#2a2433" stroke-width="2.2"/>
-              <path d="M518 303 Q534 301 554 305" fill="none" stroke="#f4b97c" stroke-width="2" stroke-linecap="round" opacity="0.75"/>
-            </g>
-
-            <!-- 10j. Brass Bike Bell -->
-            <g transform="translate(656 266)">
-              <path d="M-8 0 A8 8 0 0 1 8 0 Z" fill="#f4bf4f" stroke="#2a2433" stroke-width="1.8"/>
-              <rect x="-9" y="-1" width="18" height="3.2" rx="1.4" fill="#c78b2a" stroke="#2a2433" stroke-width="1.4"/>
-              <path d="M-3 -5 A4 4 0 0 1 2 -6" fill="none" stroke="#fff7d6" stroke-width="1.6" stroke-linecap="round"/>
-            </g>
-
-            <!-- 10k. Woven Front Basket + Baby Milk Bottle + Plush Teddy Bear + Spinning Pinwheel -->
-            <g id="basket-group">
-              <!-- Basket mounting bracket -->
-              <line x1="668" y1="306" x2="692" y2="306" stroke="#525b63" stroke-width="3.5" stroke-linecap="round"/>
-              <line x1="674" y1="322" x2="698" y2="318" stroke="#525b63" stroke-width="3" stroke-linecap="round"/>
-
-              <!-- Cargo inside basket (bobs gently!) -->
-              <g id="basket-cargo">
-                <!-- Baby Milk Bottle (奶瓶) -->
-                <g transform="translate(703 272) rotate(-14)">
-                  <!-- Bottle body -->
-                  <rect x="-10" y="-18" width="20" height="32" rx="6" fill="#edf6f7" stroke="#2a2433" stroke-width="1.8"/>
-                  <!-- Creamy milk inside -->
-                  <path d="M-8.5 -5 H8.5 V8 A4.5 4.5 0 0 1 4 12.5 H-4 A4.5 4.5 0 0 1 -8.5 8 Z" fill="url(#milk-grad)"/>
-                  <!-- Measurement ticks -->
-                  <g stroke="#5b9aa0" stroke-width="1.1" stroke-linecap="round">
-                    <line x1="-5" y1="-9" x2="-1" y2="-9"/>
-                    <line x1="-5" y1="-3" x2="0.5" y2="-3"/>
-                    <line x1="-5" y1="3" x2="-1" y2="3"/>
-                  </g>
-                  <!-- Coral screw collar -->
-                  <rect x="-11" y="-23" width="22" height="7" rx="2.5" fill="#eb6c58" stroke="#2a2433" stroke-width="1.8"/>
-                  <!-- Soft amber silicone nipple -->
-                  <path d="M-5.5 -23 Q-5 -32 0 -33 Q5 -32 5.5 -23 Z" fill="#f7c873" stroke="#2a2433" stroke-width="1.7"/>
-                  <ellipse cx="-1.5" cy="-28.5" rx="1.2" ry="2.2" fill="#fff7da" opacity="0.8"/>
-                </g>
-
-                <!-- Tiny Plush Teddy Bear peeking out -->
-                <g transform="translate(729 270) rotate(8)">
-                  <!-- Bear ears -->
-                  <circle cx="-11" cy="-16" r="6" fill="#be7c45" stroke="#2a2433" stroke-width="1.8"/>
-                  <circle cx="-11" cy="-16" r="2.8" fill="#ebd0ab"/>
-                  <circle cx="11" cy="-16" r="6" fill="#be7c45" stroke="#2a2433" stroke-width="1.8"/>
-                  <circle cx="11" cy="-16" r="2.8" fill="#ebd0ab"/>
-                  <!-- Bear head & upper chest -->
-                  <ellipse cx="0" cy="4" rx="12" ry="12" fill="#c9874f" stroke="#2a2433" stroke-width="1.8"/>
-                  <circle cx="0" cy="-6" r="13.5" fill="#cc8a52" stroke="#2a2433" stroke-width="1.8"/>
-                  <!-- Snout -->
-                  <ellipse cx="1.5" cy="-2.5" rx="5.5" ry="4.2" fill="#f3dfc2"/>
-                  <ellipse cx="1.5" cy="-4.2" rx="2.2" ry="1.5" fill="#3a2820"/>
-                  <path d="M-0.8 -1 Q1.5 1 3.8 -1" fill="none" stroke="#3a2820" stroke-width="1.2" stroke-linecap="round"/>
-                  <!-- Button eyes -->
-                  <circle cx="-4.2" cy="-8.5" r="1.7" fill="#2a2433"/>
-                  <circle cx="6.2" cy="-8.5" r="1.7" fill="#2a2433"/>
-                  <!-- Cute coral bowtie -->
-                  <polygon points="0,7 -6,4 -6,10" fill="#e85f4b" stroke="#2a2433" stroke-width="1.1"/>
-                  <polygon points="0,7 6,4 6,10" fill="#e85f4b" stroke="#2a2433" stroke-width="1.1"/>
-                  <circle cx="0" cy="7" r="2" fill="#f9d26b"/>
-                </g>
-              </g>
-
-              <!-- Woven basket body -->
-              <path d="M685 278 L751 278 L743 321 Q742 325 737 325 L697 325 Q692 325 691 321 Z" fill="url(#basket-grad)" stroke="#2a2433" stroke-width="2.2" stroke-linejoin="round"/>
-              <!-- Basket weave texture -->
-              <g stroke="#9b672c" stroke-width="1.4" opacity="0.65">
-                <line x1="688" y1="291" x2="748" y2="291"/>
-                <line x1="690" y1="303" x2="746" y2="303"/>
-                <line x1="692" y1="315" x2="744" y2="315"/>
-                <line x1="702" y1="278" x2="706" y2="325"/>
-                <line x1="718" y1="278" x2="718" y2="325"/>
-                <line x1="734" y1="278" x2="730" y2="325"/>
-              </g>
-              <!-- Basket thick braided rim -->
-              <rect x="682" y="272" width="72" height="8" rx="4" fill="#f3cd8d" stroke="#2a2433" stroke-width="2"/>
-              <!-- Teddy paws resting on rim -->
-              <ellipse cx="718" cy="276" rx="4.5" ry="3.2" fill="#c9874f" stroke="#2a2433" stroke-width="1.6"/>
-              <ellipse cx="737" cy="277" rx="4.5" ry="3.2" fill="#c9874f" stroke="#2a2433" stroke-width="1.6"/>
-
-              <!-- Pinwheel Stick & Spinning Blades -->
-              <line x1="744" y1="276" x2="754" y2="244" stroke="#8a5c34" stroke-width="3" stroke-linecap="round"/>
-              <g id="pinwheel-spin" transform="translate(754 244)">
-                <path d="M0 0 C-3 -10 5 -22 14 -16 C12 -6 7 -1 0 0 Z" fill="#eb634d" stroke="#2a2433" stroke-width="1.4"/>
-                <path d="M0 0 C10 -3 22 5 16 14 C6 12 1 7 0 0 Z" fill="#f6c544" stroke="#2a2433" stroke-width="1.4"/>
-                <path d="M0 0 C3 10 -5 22 -14 16 C-12 6 -7 1 0 0 Z" fill="#3b9496" stroke="#2a2433" stroke-width="1.4"/>
-                <path d="M0 0 C-10 3 -22 -5 -16 -14 C-6 -12 -1 -7 0 0 Z" fill="#82c98d" stroke="#2a2433" stroke-width="1.4"/>
-                <circle cx="0" cy="0" r="3.4" fill="#fff7e2" stroke="#2a2433" stroke-width="1.4"/>
-              </g>
-            </g>
-
-            <!-- 10l. Near-side Training Wheel (auxiliary wheel) -->
-            <g>
-              <path d="M496 404 L456 434" stroke="#2a2433" stroke-width="10" stroke-linecap="round"/>
-              <path d="M496 404 L456 434" stroke="#dde4e9" stroke-width="5.5" stroke-linecap="round"/>
-              <circle cx="496" cy="404" r="5" fill="#e8b35a" stroke="#2a2433" stroke-width="1.6"/>
-              <g id="tw-near-spin" transform="translate(456 434)">
-                <circle cx="0" cy="0" r="19" fill="#f7efe1" stroke="#352f3d" stroke-width="6"/>
-                <circle cx="0" cy="0" r="14.5" fill="none" stroke="#2f6f73" stroke-width="2.2"/>
-                <g stroke="#508c8e" stroke-width="2" stroke-linecap="round">
-                  <line x1="0" y1="-13" x2="0" y2="13"/>
-                  <line x1="-13" y1="0" x2="13" y2="0"/>
-                  <line x1="-9.2" y1="-9.2" x2="9.2" y2="9.2"/>
-                  <line x1="9.2" y1="-9.2" x2="-9.2" y2="9.2"/>
-                </g>
-                <circle cx="0" cy="0" r="4.8" fill="#eb6c58" stroke="#2a2433" stroke-width="1.5"/>
-              </g>
-            </g>
-
-            <!-- 10m. THE BABY RIDER (奶娃主体: 身体、口水巾、头与小熊头盔) -->
-            <g id="baby-torso">
-              <!-- Chubby baby torso in striped sweater -->
-              <path d="M524 294 C520 264 532 232 558 225 C584 218 602 242 598 276 C595 304 574 316 546 315 C530 314 525 306 524 294 Z" fill="#fff8ea" stroke="#2a2433" stroke-width="2.4"/>
-              <!-- Soft ochre sweater stripes -->
-              <g stroke="#eab054" stroke-width="4" stroke-linecap="round" opacity="0.85">
-                <path d="M532 244 Q562 239 592 246"/>
-                <path d="M527 258 Q560 253 596 261"/>
-                <path d="M525 272 Q560 268 596 275"/>
-              </g>
-              <!-- Denim-teal bib overalls (背带裤) & chubby diaper bottom -->
-              <path d="M522 290 C519 310 534 322 556 320 C577 318 594 307 596 286 L595 264 C595 256 588 250 578 250 L554 251 C545 251 540 257 539 266 L538 282 L522 290 Z" fill="url(#overall-grad)" stroke="#2a2433" stroke-width="2.4" stroke-linejoin="round"/>
-              <!-- Overall shoulder straps -->
-              <path d="M551 254 L547 228" fill="none" stroke="#2a2433" stroke-width="11" stroke-linecap="round"/>
-              <path d="M551 254 L547 228" fill="none" stroke="#458890" stroke-width="7" stroke-linecap="round"/>
-              <path d="M583 253 L576 227" fill="none" stroke="#2a2433" stroke-width="10" stroke-linecap="round"/>
-              <path d="M583 253 L576 227" fill="none" stroke="#458890" stroke-width="6.2" stroke-linecap="round"/>
-              <!-- Shiny brass overall buttons -->
-              <circle cx="551" cy="256" r="3.6" fill="#f7c85c" stroke="#2a2433" stroke-width="1.4"/>
-              <circle cx="583" cy="255" r="3.6" fill="#f7c85c" stroke="#2a2433" stroke-width="1.4"/>
-              <!-- Front bib pocket + tiny embroidered star -->
-              <path d="M557 265 H583 V280 Q583 288 570 288 Q557 288 557 280 Z" fill="#3a7b82" stroke="#2a2433" stroke-width="1.7"/>
-              <polygon points="570,271 571.6,274.8 575.6,275.2 572.6,277.8 573.5,281.8 570,279.6 566.5,281.8 567.4,277.8 564.4,275.2 568.4,274.8" fill="#fce186"/>
-
-              <!-- Sunny scalloped baby bib (口水巾) + clipped pacifier -->
-              <g id="baby-bib">
-                <path d="M554 224 C568 230 584 228 594 221 C601 232 601 244 592 250 C586 254 581 249 576 253 C570 256 564 250 558 249 C551 246 549 233 554 224 Z" fill="url(#bib-grad)" stroke="#2a2433" stroke-width="2" stroke-linejoin="round"/>
-                <!-- Cute tiny duck/cloud dot motif on bib -->
-                <circle cx="576" cy="239" r="3.8" fill="#fff7dc"/>
-                <circle cx="581" cy="239" r="2.2" fill="#eb6c58"/>
-              </g>
-              <!-- Pacifier clip chain & cute pacifier clipped at bib front -->
-              <g id="pacifier-clip" transform="translate(589 236)">
-                <circle cx="0" cy="0" r="2.6" fill="#eb6c58" stroke="#2a2433" stroke-width="1.2"/>
-                <circle cx="3.5" cy="4.5" r="2.1" fill="#fff4d4" stroke="#2a2433" stroke-width="1"/>
-                <circle cx="7" cy="9.5" r="2.1" fill="#8ad0cc" stroke="#2a2433" stroke-width="1"/>
-                <ellipse cx="11.5" cy="15.5" rx="6.2" ry="4.5" transform="rotate(-14 11.5 15.5)" fill="#f38672" stroke="#2a2433" stroke-width="1.4"/>
-                <circle cx="11.5" cy="15.5" r="2.3" fill="#ffe188" stroke="#2a2433" stroke-width="1.1"/>
-              </g>
-
-              <!-- BABY HEAD + BEAR-EAR HELMET (pivots at neck 568,224) -->
-              <g id="baby-head">
-                <!-- Fluffy back baby hair peeking under helmet -->
-                <path d="M532 184 C522 192 522 206 533 212 C529 218 538 224 547 220 Z" fill="#4f3629" stroke="#2a2433" stroke-width="2" stroke-linejoin="round"/>
-                <!-- Chubby baby head (3/4 view facing right) -->
-                <path d="M537 176 C536 144 560 128 588 132 C614 136 628 156 627 179 C631 190 626 206 612 214 C596 225 568 226 550 215 C538 207 536 192 537 176 Z" fill="url(#skin-grad)" stroke="#2a2433" stroke-width="2.4"/>
-                <!-- Cute plump near ear -->
-                <circle cx="539" cy="186" r="10.5" fill="#fad0ac" stroke="#2a2433" stroke-width="2.2"/>
-                <path d="M536 182 Q541 185 538 190" fill="none" stroke="#c98d66" stroke-width="1.8" stroke-linecap="round"/>
-
-                <!-- Rosy chubby cheeks -->
-                <ellipse cx="578" cy="194" rx="11.5" ry="7.2" fill="#ff8b80" opacity="0.62"/>
-                <circle cx="574" cy="192" r="2" fill="#fff6f0" opacity="0.85"/>
-                <ellipse cx="619" cy="191" rx="7.5" ry="5.5" fill="#ff8b80" opacity="0.58"/>
-
-                <!-- Cute small button nose -->
-                <path d="M608 182 Q615 185 609 189" fill="none" stroke="#bf7e58" stroke-width="2.1" stroke-linecap="round"/>
-
-                <!-- Happy eyebrows -->
-                <path d="M585 162 Q592 158 599 162" fill="none" stroke="#4f3629" stroke-width="2.2" stroke-linecap="round"/>
-                <path d="M611 162 Q617 158 622 162" fill="none" stroke="#4f3629" stroke-width="2" stroke-linecap="round"/>
-
-                <!-- Expressive Eyes (Open) -->
-                <g id="eyes-open">
-                  <!-- Near eye -->
-                  <ellipse cx="592" cy="175" rx="6.2" ry="7.2" fill="#2a2433"/>
-                  <circle cx="594.2" cy="172.2" r="2.5" fill="#ffffff"/>
-                  <circle cx="590" cy="177.8" r="1.2" fill="#ffffff"/>
-                  <!-- Far eye -->
-                  <ellipse cx="616" cy="175" rx="5.2" ry="6.6" fill="#2a2433"/>
-                  <circle cx="617.8" cy="172.5" r="2.1" fill="#ffffff"/>
-                  <circle cx="614.2" cy="177.5" r="1" fill="#ffffff"/>
-                </g>
-                <!-- Expressive Eyes (Happy Blink) -->
-                <g id="eyes-blink" display="none" fill="none" stroke="#2a2433" stroke-width="2.8" stroke-linecap="round">
-                  <path d="M585 176 Q592 169 599 176"/>
-                  <path d="M610 176 Q616 170 622 176"/>
-                </g>
-
-                <!-- Big joyful giggling mouth with two tiny baby teeth! -->
-                <g>
-                  <path d="M592 195 Q605 198 616 194 C617 207 608 214 599 212 C591 210 589 202 592 195 Z" fill="#b83b46" stroke="#2a2433" stroke-width="2" stroke-linejoin="round"/>
-                  <!-- Warm coral tongue -->
-                  <path d="M595 207 Q603 203 611 207 C607 213 599 213 595 207 Z" fill="#f37c7a"/>
-                  <!-- Two cute tiny white baby teeth! -->
-                  <rect x="600" y="195.8" width="4.4" height="4.2" rx="1.2" fill="#ffffff" stroke="#2a2433" stroke-width="0.9"/>
-                  <rect x="604.6" y="195.8" width="4.4" height="4.2" rx="1.2" fill="#ffffff" stroke="#2a2433" stroke-width="0.9"/>
-                </g>
-
-                <!-- Bouncy baby forehead hair curl -->
-                <g id="hair-curl">
-                  <path d="M598 148 C606 144 614 152 608 158 C604 162 597 159 599 154" fill="none" stroke="#4f3629" stroke-width="4.2" stroke-linecap="round"/>
-                  <path d="M562 152 Q572 160 582 150" fill="none" stroke="#4f3629" stroke-width="4.5" stroke-linecap="round"/>
-                </g>
-
-                <!-- Helmet Chin Strap & Buckle -->
-                <path d="M549 174 Q560 212 586 221" fill="none" stroke="#2a2433" stroke-width="7.2" stroke-linecap="round"/>
-                <path d="M549 174 Q560 212 586 221" fill="none" stroke="#f7eedd" stroke-width="3.8" stroke-linecap="round"/>
-                <rect x="564" y="208" width="9" height="6.5" rx="2" transform="rotate(24 568 211)" fill="#eb6c58" stroke="#2a2433" stroke-width="1.4"/>
-
-                <!-- ADORABLE BEAR-EARED TODDLER SAFETY HELMET -->
-                <g>
-                  <!-- Far bear ear on helmet -->
-                  <circle cx="598" cy="126" r="12" fill="#3d8d8d" stroke="#2a2433" stroke-width="2.3"/>
-                  <circle cx="599" cy="126.5" r="5.8" fill="#f8e8c8"/>
-                  <!-- Near bear ear on helmet -->
-                  <circle cx="556" cy="130" r="13.5" fill="#50a5a2" stroke="#2a2433" stroke-width="2.3"/>
-                  <circle cx="557.5" cy="130.5" r="6.5" fill="#f8e8c8"/>
-                  <!-- Helmet outer shell -->
-                  <path d="M527 174 C523 136 551 116 584 119 C611 121 631 138 634 156 C622 153 606 151 588 153 C568 155 552 168 548 179 C539 179 532 178 527 174 Z" fill="url(#helmet-grad)" stroke="#2a2433" stroke-width="2.5" stroke-linejoin="round"/>
-                  <!-- Glossy white helmet highlight -->
-                  <path d="M546 138 Q568 124 596 128" fill="none" stroke="#d9f6f2" stroke-width="4.5" stroke-linecap="round" opacity="0.72"/>
-                  <!-- Helmet air vents -->
-                  <rect x="576" y="135" width="16" height="5.5" rx="2.7" transform="rotate(6 584 138)" fill="#2a5d62" stroke="#2a2433" stroke-width="1.3"/>
-                  <rect x="600" y="140" width="13" height="5" rx="2.5" transform="rotate(14 606 142)" fill="#2a5d62" stroke="#2a2433" stroke-width="1.3"/>
-                  <!-- Golden star sticker on helmet side -->
-                  <polygon points="552,150 554.5,155.2 560.2,155.8 555.8,159.5 557.1,165 552,162 546.9,165 548.2,159.5 543.8,155.8 549.5,155.2" fill="#ffd65a" stroke="#2a2433" stroke-width="1.3"/>
-                  <!-- Warm coral helmet brim trim -->
-                  <path d="M528 173 C535 178 544 179 549 178 C556 165 573 155 591 153 C608 151 622 153 633 156" fill="none" stroke="#f0725b" stroke-width="3.6" stroke-linecap="round"/>
-                </g>
-              </g>
-            </g>
-
-            <!-- 10n. Near Baby Leg, Near Crank & Near Sneaker -->
-            <g id="leg-near">
-              <!-- Outer ink contour -->
-              <path id="leg-near-ink" d="M546 302 L582 356 L597 392" fill="none" stroke="#2a2433" stroke-width="31" stroke-linecap="round" stroke-linejoin="round"/>
-              <!-- Denim overall leg fill -->
-              <path id="leg-near-fill" d="M546 302 L582 356 L597 392" fill="none" stroke="url(#overall-grad)" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/>
-              <!-- Cute rolled cuff + striped baby sock at ankle -->
-              <g id="ankle-near">
-                <rect x="-12" y="-12" width="24" height="9" rx="4" fill="#6fb2b8" stroke="#2a2433" stroke-width="2"/>
-                <rect x="-8" y="-4" width="16" height="8" rx="3" fill="#fff7e6" stroke="#2a2433" stroke-width="1.6"/>
-                <line x1="-7" y1="0" x2="7" y2="0" stroke="#eb6c58" stroke-width="2.2"/>
-              </g>
-            </g>
-            <!-- Near crank arm -->
-            <g>
-              <line id="crank-near-ink" x1="576" y1="406" x2="604" y2="406" stroke="#2a2433" stroke-width="10.5" stroke-linecap="round"/>
-              <line id="crank-near" x1="576" y1="406" x2="604" y2="406" stroke="#e2e8ed" stroke-width="6.2" stroke-linecap="round"/>
-              <circle cx="576" cy="406" r="6" fill="#f3bf56" stroke="#2a2433" stroke-width="1.8"/>
-            </g>
-            <!-- Near baby sneaker -->
-            <g id="foot-near">
-              <path d="M-13 -11 C-15 2 -13 9 -6 10 L21 10 C27 10 28 3 24 -2 C18 -7 11 -8 6 -12 Z" fill="#eb624d" stroke="#2a2433" stroke-width="2.2" stroke-linejoin="round"/>
-              <!-- Crisp white rubber toe cap -->
-              <path d="M14 -2 C21 -2 26 2 25 8 L15 8 Z" fill="#fffaf0" stroke="#2a2433" stroke-width="1.4"/>
-              <!-- Two cute white velcro straps -->
-              <rect x="-3" y="-6.5" width="11" height="3.2" rx="1.4" transform="rotate(14 2 -5)" fill="#fffaf0" stroke="#2a2433" stroke-width="1"/>
-              <rect x="3" y="-2.5" width="10" height="3.2" rx="1.4" transform="rotate(14 8 -1)" fill="#fffaf0" stroke="#2a2433" stroke-width="1"/>
-              <!-- Sneaker sole -->
-              <rect x="-13" y="6.5" width="39" height="5" rx="2.4" fill="#fff8ec" stroke="#2a2433" stroke-width="1.8"/>
-            </g>
-            <!-- Near pedal platform -->
-            <g id="pedal-near">
-              <rect x="-13" y="-3.5" width="26" height="7" rx="3" fill="#474152" stroke="#2a2433" stroke-width="1.8"/>
-              <rect x="-7" y="-1.3" width="14" height="2.6" rx="1.2" fill="#f6c453"/>
-            </g>
-
-            <!-- 10o. Near Handlebar, Near Baby Arm & Fluttering Tassels -->
-            <g>
-              <!-- Handlebar chrome sweep -->
-              <path d="M659 266 Q652 272 634 274" fill="none" stroke="#2a2433" stroke-width="9.5" stroke-linecap="round"/>
-              <path d="M659 266 Q652 272 634 274" fill="none" stroke="#e4eaee" stroke-width="5.5" stroke-linecap="round"/>
-              <!-- Tan rubber handlebar grip -->
-              <path d="M645 273 L629 275" fill="none" stroke="#2a2433" stroke-width="13" stroke-linecap="round"/>
-              <path d="M645 273 L629 275" fill="none" stroke="#cf8a49" stroke-width="9" stroke-linecap="round"/>
-              <!-- Near baby arm (IK driven) -->
-              <g id="arm-near-group">
-                <path id="arm-near-ink" d="M562 238 L595 271 L636 274" fill="none" stroke="#2a2433" stroke-width="25" stroke-linecap="round" stroke-linejoin="round"/>
-                <path id="arm-near-fill" d="M562 238 L595 271 L636 274" fill="none" stroke="#fff8ea" stroke-width="20.5" stroke-linecap="round" stroke-linejoin="round"/>
-                <path id="arm-near-stripe" d="M562 238 L595 271 L636 274" fill="none" stroke="#eab054" stroke-width="18.5" stroke-dasharray="4.5 7.5" stroke-linecap="butt" stroke-linejoin="round"/>
-                <!-- Cute plump baby hand gripping handlebar -->
-                <g transform="translate(636 274)">
-                  <circle cx="0" cy="0" r="9.8" fill="#fcd5b4" stroke="#2a2433" stroke-width="2.1"/>
-                  <path d="M-3 -3.5 Q2 -6 6 -2 M-2 1 Q3 -1 6 2.5 M-1 5 Q3 4 5 6" fill="none" stroke="#c88d67" stroke-width="1.5" stroke-linecap="round"/>
-                </g>
-              </g>
-              <!-- Fluttering handlebar tassel streamers emerging from outer bar-end! -->
-              <g>
-                <path id="tassel-0" d="M627 278 Q604 292 574 288" fill="none" stroke="#f5b83d" stroke-width="4.4" stroke-linecap="round"/>
-                <path id="tassel-1" d="M627 279 Q602 299 570 301" fill="none" stroke="#3ba0a0" stroke-width="4.2" stroke-linecap="round"/>
-                <path id="tassel-2" d="M627 280 Q606 306 576 312" fill="none" stroke="#eb634d" stroke-width="4" stroke-linecap="round"/>
-                <circle cx="628" cy="276" r="4.5" fill="#f7c85c" stroke="#2a2433" stroke-width="1.6"/>
-              </g>
-            </g>
-          </g>
-
-          <!-- 11. Cheerful Butterflies & Drifting Dandelion Motes -->
-          <g id="ambient-air">
-            <!-- Butterfly 1 (Warm Gold) -->
-            <g id="bfly-1" transform="translate(796 226)">
-              <g id="bfly-1-wings">
-                <path d="M0 0 C-10 -14 -20 -6 -11 3 C-16 9 -7 15 0 6 Z" fill="#ffd057" stroke="#2a2433" stroke-width="1.3"/>
-                <path d="M0 0 C10 -14 20 -6 11 3 C16 9 7 15 0 6 Z" fill="#ffb845" stroke="#2a2433" stroke-width="1.3"/>
-              </g>
-              <line x1="0" y1="-5" x2="0" y2="7" stroke="#2a2433" stroke-width="2" stroke-linecap="round"/>
-            </g>
-            <!-- Butterfly 2 (Soft Coral) -->
-            <g id="bfly-2" transform="translate(838 258)">
-              <g id="bfly-2-wings">
-                <path d="M0 0 C-8 -11 -16 -5 -9 2 C-13 7 -6 12 0 5 Z" fill="#f7927e" stroke="#2a2433" stroke-width="1.2"/>
-                <path d="M0 0 C8 -11 16 -5 9 2 C13 7 6 12 0 5 Z" fill="#f37660" stroke="#2a2433" stroke-width="1.2"/>
-              </g>
-              <line x1="0" y1="-4" x2="0" y2="6" stroke="#2a2433" stroke-width="1.8" stroke-linecap="round"/>
-            </g>
-            <!-- Sunlit floating dandelion motes -->
-            <g id="motes" fill="#fffaf0">
-              <circle id="mote-0" cx="420" cy="180" r="2.2" opacity="0.7"/>
-              <circle id="mote-1" cx="620" cy="140" r="1.8" opacity="0.65"/>
-              <circle id="mote-2" cx="810" cy="210" r="2.4" opacity="0.7"/>
-              <circle id="mote-3" cx="510" cy="270" r="1.9" opacity="0.6"/>
-              <circle id="mote-4" cx="720" cy="115" r="2.1" opacity="0.65"/>
-            </g>
-          </g>
-
-          <!-- 12. Foreground Grass Silhouette Layer -->
-          <g id="layer-fg">
-            <use href="#tile-fg" x="0"/>
-            <use href="#tile-fg" x="800"/>
-            <use href="#tile-fg" x="1600"/>
-          </g>
+          <g id="bcl-near-cuff" transform="translate(641 311)"><circle r="10.5" fill="#FFE8B4" stroke="#2D2437" stroke-width="3.4"/></g>
+          <g id="bcl-near-hand" transform="translate(679 295)"><circle r="9" fill="#F7C6A3" stroke="#2D2437" stroke-width="4"/><circle cx="-2" cy="-2.5" r="2.2" fill="#FFE0C7" opacity=".9"/></g>
           <!-- /EDIT -->
         </svg>
       </div>
       <figcaption class="plate">
-        <span>PLATE 02 &nbsp;/&nbsp; <!-- EDIT:plate -->TODDLER CRUISE<!-- /EDIT --></span>
+        <span>PLATE 03 &nbsp;/&nbsp; <!-- EDIT:plate -->THE MILK RUN<!-- /EDIT --></span>
         <span class="plate-right">
           <span class="plate-distance" id="distance">0.0 m</span>
           <span class="plate-dir">ON THE ROAD &nbsp;→</span>
@@ -967,7 +405,8 @@
         <label for="edition">日期 · 模型</label>
         <select id="edition" aria-label="选择历史模型版本">
           <option value="versions/2026-12-21-2158-gpt-6.3-astra.html">2026.12.21 21:58 · gpt-6.3-astra</option>
-          <option selected value="versions/2026-12-21-2225-gemini-4-neon.html">2026.12.21 22:25 · Gemini 4 Neon</option>
+          <option value="versions/2026-12-21-2225-gemini-4-neon.html">2026.12.21 22:25 · Gemini 4 Neon</option>
+          <option selected value="versions/2026-12-21-2230-deepseek-v4-flash.html">2026.12.21 22:30 · deepseek-v4-flash</option>
         </select>
       </div>
     </section>
@@ -975,12 +414,12 @@
     <section class="meta" aria-label="本次实验档案信息">
       <div>
         <span class="meta-label">MODEL LABEL / 模型记录</span>
-        <span class="meta-value" id="model">Gemini 4 Neon</span>
+        <span class="meta-value" id="model">deepseek-v4-flash</span>
         <span class="meta-sub">本次实验记录标签（不代表对后端模型身份的独立验证）</span>
       </div>
       <div>
         <span class="meta-label">TESTED AT / 测试时间</span>
-        <time class="meta-value" datetime="2026-12-21T22:25:27+08:00">2026.12.21 · 22:25:27</time>
+        <time class="meta-value" datetime="2026-12-21T22:30:45+08:00">2026.12.21 · 22:30:45</time>
         <span class="meta-sub">Asia/Shanghai · UTC+8</span>
       </div>
       <div class="meta-note-col">
@@ -991,14 +430,14 @@
     </section>
 
     <footer class="foot">
-      <span>BABY CYCLE LAB &nbsp;/&nbsp; VOL. 02 &nbsp;/&nbsp; Gemini 4 Neon</span>
-      <time datetime="2026-12-21T22:25:27+08:00">2026-12-21T22:25:27+08:00</time>
+      <span>BABY CYCLE LAB &nbsp;/&nbsp; VOL. 03 &nbsp;/&nbsp; deepseek-v4-flash</span>
+      <time datetime="2026-12-21T22:30:45+08:00">2026-12-21T22:30:45+08:00</time>
     </footer>
   </main>
 
 <script>
   'use strict';
-  const VERSION_ID = '2026-12-21-2225-gemini-4-neon';
+  const VERSION_ID = '2026-12-21-2230-deepseek-v4-flash';
   const byId = id => document.getElementById(id);
   const edition = byId('edition');
   const root = new URL(location.pathname.includes('/versions/') ? '../' : './', location.href);
@@ -1023,219 +462,95 @@
   let seconds = 0, previous = null, frame = null, rate = 1, playing = !motion.matches;
 
   // EDIT:motion
-  const NS = 'http://www.w3.org/2000/svg';
-  const picketGroup = byId('fence-pickets');
-  for (let i = 0; i < 20; i++) {
-    const x = i * 30 + 6;
-    const p = document.createElementNS(NS, 'path');
-    p.setAttribute('d', `M${x} 388 V360 L${x + 5.5} 353 L${x + 11} 360 V388 Z`);
-    picketGroup.appendChild(p);
+  const bclWheelRate = 3.05;
+  const bclCrankRate = 1.68;
+  const bclCrankRadius = 23;
+  const bclLegLength = 66;
+  const bclWrap = (base, speed, t, span, margin) => (((base + speed * t) % span + span) % span) - margin;
+  const bclMix = (a, b, k) => ({ x: a.x + (b.x - a.x) * k, y: a.y + (b.y - a.y) * k });
+
+  function bclKnee(hip, ankle) {
+    const dx = ankle.x - hip.x, dy = ankle.y - hip.y;
+    const distance = Math.max(0.0001, Math.hypot(dx, dy));
+    const lift = Math.sqrt(Math.max(0, bclLegLength * bclLegLength - distance * distance * 0.25));
+    return {
+      x: (hip.x + ankle.x) * 0.5 + dy / distance * lift,
+      y: (hip.y + ankle.y) * 0.5 - dx / distance * lift
+    };
   }
 
-  // Two-bone analytical inverse kinematics (bendDir: +1 bends forward/+x for downward leg, -1 bends downward for rightward arm)
-  function solveIK(ax, ay, bx, by, l1, l2, bendDir) {
-    const dx = bx - ax, dy = by - ay;
-    const dist = Math.hypot(dx, dy) || 1e-6;
-    const clamped = Math.min(l1 + l2 - 0.5, Math.max(Math.abs(l1 - l2) + 0.5, dist));
-    const a = (l1 * l1 - l2 * l2 + clamped * clamped) / (2 * clamped);
-    const h = Math.sqrt(Math.max(0, l1 * l1 - a * a));
-    const ux = dx / dist, uy = dy / dist;
-    const mx = ax + a * ux, my = ay + a * uy;
-    return [mx + bendDir * h * uy, my - bendDir * h * ux];
+  function bclSetLeg(tag, hip, ankle, rotation) {
+    const knee = bclKnee(hip, ankle);
+    const leg = `M${hip.x.toFixed(2)} ${hip.y.toFixed(2)} L${knee.x.toFixed(2)} ${knee.y.toFixed(2)} L${ankle.x.toFixed(2)} ${ankle.y.toFixed(2)}`;
+    byId(`bcl-${tag}-leg-edge`).setAttribute('d', leg);
+    byId(`bcl-${tag}-leg-fill`).setAttribute('d', leg);
+    const sockStart = bclMix(knee, ankle, 0.72);
+    const sock = `M${sockStart.x.toFixed(2)} ${sockStart.y.toFixed(2)} L${ankle.x.toFixed(2)} ${ankle.y.toFixed(2)}`;
+    byId(`bcl-${tag}-sock-edge`).setAttribute('d', sock);
+    byId(`bcl-${tag}-sock-fill`).setAttribute('d', sock);
+    transform(`bcl-foot-${tag}`, `translate(${ankle.x.toFixed(2)} ${ankle.y.toFixed(2)}) rotate(${rotation.toFixed(2)})`);
   }
 
-  const BBX = 576, BBY = 406, CRANK_R = 28;
-  const RWX = 496, RWY = 404, FWX = 704, FWY = 404;
-  const TWX = 456, TWY = 434, TW_FAR_X = 465, TW_FAR_Y = 430;
-  const THIGH = 68, SHIN = 62, UPPER_ARM = 46, FORE_ARM = 44;
-  const CRANK_OMEGA = 5.2;          // rad/s
-  const WHEEL_OMEGA = CRANK_OMEGA * 1.15; // rad/s
-  const ROAD_SPEED = WHEEL_OMEGA * 52;    // px/s (exact no-slip rolling)
-  const TW_OMEGA = ROAD_SPEED / 22;
-  const TW_FAR_OMEGA = ROAD_SPEED / 20;
-  const METRES_PER_SEC = 2.8;
-
-  const dustEls = [0, 1, 2, 3].map(i => byId(`dust-${i}`));
-  const moteEls = [0, 1, 2, 3, 4].map(i => byId(`mote-${i}`));
-  const moteSeeds = [
-    { x0: 1120, y0: 155, vx: 62, amp: 14, freq: 1.5, ph: 0.4 },
-    { x0: 860,  y0: 118, vx: 48, amp: 11, freq: 1.9, ph: 1.7 },
-    { x0: 640,  y0: 215, vx: 74, amp: 16, freq: 1.3, ph: 3.1 },
-    { x0: 410,  y0: 168, vx: 55, amp: 12, freq: 2.1, ph: 4.5 },
-    { x0: 980,  y0: 252, vx: 68, amp: 10, freq: 1.7, ph: 2.3 }
-  ];
+  function bclSetArm(tag, shoulder, elbow, hand) {
+    const bend = `M${shoulder.x.toFixed(2)} ${shoulder.y.toFixed(2)} Q${(shoulder.x + (elbow.x - shoulder.x) * 0.72).toFixed(2)} ${(shoulder.y + (elbow.y - shoulder.y) * 0.72 + 2).toFixed(2)} ${elbow.x.toFixed(2)} ${elbow.y.toFixed(2)}`;
+    const reach = `M${elbow.x.toFixed(2)} ${elbow.y.toFixed(2)} L${hand.x.toFixed(2)} ${hand.y.toFixed(2)}`;
+    byId(`bcl-${tag}-upper-edge`).setAttribute('d', bend);
+    byId(`bcl-${tag}-upper`).setAttribute('d', bend);
+    byId(`bcl-${tag}-fore-edge`).setAttribute('d', reach);
+    byId(`bcl-${tag}-fore`).setAttribute('d', reach);
+    transform(`bcl-${tag}-cuff`, `translate(${elbow.x.toFixed(2)} ${elbow.y.toFixed(2)})`);
+  }
 
   function draw(t) {
-    // 1. Seamless parallax layers
-    move('layer-clouds', -((t * 16) % 1200), 0);
-    move('layer-far',    -((t * 36) % 1200), 0);
-    move('layer-mid',    -((t * 96) % 1200), 0);
-    move('layer-fence',  -((t * 176) % 600), 0);
-    move('layer-road',   -((t * ROAD_SPEED) % 600), 0);
-    move('layer-fg',     -((t * (ROAD_SPEED * 1.34)) % 800), 0);
+    const wheelDeg = (t * bclWheelRate * 180 / pi).toFixed(2);
+    const crank = t * bclCrankRate + 0.34;
+    const crankDeg = crank * 180 / pi;
+    const bob = 1.7 * sin(crank * 2 + 0.3);
+    const blinkPhase = t % 4.3;
+    const blink = blinkPhase > 4.05 && blinkPhase < 4.25 ? 1 - 0.88 * sin((blinkPhase - 4.05) / 0.2 * pi) : 1;
 
-    // Gentle rotating sun rays
-    transform('sun-rays', `rotate(${(t * 7) % 360})`);
+    transform('bcl-rear-wheel', `rotate(${wheelDeg} 500 422)`);
+    transform('bcl-front-wheel', `rotate(${wheelDeg} 710 422)`);
+    transform('bcl-chainring', `rotate(${crankDeg.toFixed(2)} 594 423)`);
+    transform('bcl-crank-near', `rotate(${crankDeg.toFixed(2)} 594 423)`);
+    transform('bcl-crank-far', `rotate(${(crankDeg + 180).toFixed(2)} 594 423)`);
 
-    // 2. Pedal & wheel kinematics
-    const theta = t * CRANK_OMEGA;
-    const wheelDeg = ((t * WHEEL_OMEGA) * 180 / pi) % 360;
-    const twDeg = ((t * TW_OMEGA) * 180 / pi) % 360;
-    const twFarDeg = ((t * TW_FAR_OMEGA) * 180 / pi) % 360;
+    const nearPedal = { x: 594 + bclCrankRadius * cos(crank), y: 423 + bclCrankRadius * sin(crank) };
+    const farPedal = { x: 594 - bclCrankRadius * cos(crank), y: 423 - bclCrankRadius * sin(crank) };
+    transform('bcl-pedal-near', `translate(${nearPedal.x.toFixed(2)} ${nearPedal.y.toFixed(2)})`);
+    transform('bcl-pedal-far', `translate(${farPedal.x.toFixed(2)} ${farPedal.y.toFixed(2)})`);
+    bclSetLeg('near', { x: 558, y: 332 + bob * 0.5 }, { x: nearPedal.x, y: nearPedal.y - 8 }, 11 * sin(crank + 0.25));
+    bclSetLeg('far', { x: 570, y: 329 + bob * 0.45 }, { x: farPedal.x, y: farPedal.y - 8 }, 11 * sin(crank + pi + 0.25));
 
-    transform('wheel-rear',  `translate(${RWX} ${RWY}) rotate(${wheelDeg})`);
-    transform('wheel-front', `translate(${FWX} ${FWY}) rotate(${wheelDeg})`);
-    transform('tw-near-spin', `translate(${TWX} ${TWY}) rotate(${twDeg})`);
-    transform('tw-far-spin',  `translate(${TW_FAR_X} ${TW_FAR_Y}) rotate(${twFarDeg})`);
+    transform('bcl-rider-body', `translate(0 ${bob.toFixed(2)})`);
+    transform('bcl-eye-near', `translate(606 230) scale(1 ${blink.toFixed(3)})`);
+    transform('bcl-eye-far', `translate(637 228) scale(1 ${blink.toFixed(3)})`);
+    transform('bcl-bottles', `rotate(${(1.7 * sin(crank + 0.7)).toFixed(2)} 742 326)`);
 
-    // Animated chain links matching crank speed
-    const chainShift = (t * 78) % 8.5;
-    byId('chain-upper').setAttribute('stroke-dashoffset', (-chainShift).toFixed(2));
-    byId('chain-lower').setAttribute('stroke-dashoffset', chainShift.toFixed(2));
+    const nearHand = { x: 679, y: 295 }, farHand = { x: 669, y: 296 };
+    bclSetArm('near', { x: 613, y: 290 + bob }, { x: 641, y: 311 + bob * 0.75 + 1.2 * sin(crank * 2 + 0.4) }, nearHand);
+    bclSetArm('far', { x: 599, y: 291 + bob }, { x: 632, y: 310 + bob * 0.75 + 1.2 * sin(crank * 2 + 1) }, farHand);
 
-    // 3. Whole-bike micro-bounce & pitch from pedal cadence
-    const bikeBounceY = -Math.abs(sin(theta)) * 2.1 + sin(t * 9.5) * 0.45;
-    const bikePitch = sin(2 * theta - 0.5) * 0.75;
-    transform('bike-bounce', `translate(0 ${bikeBounceY.toFixed(2)}) rotate(${bikePitch.toFixed(2)} 600 456)`);
+    const waveA = sin(t * 5.2), waveB = sin(t * 5.2 + 1.35);
+    byId('bcl-scarf-a').setAttribute('d', `M582 ${(280 + bob).toFixed(2)} C560 ${(272 + bob + 4 * waveA).toFixed(2)} 541 ${(252 + bob - 6 * waveB).toFixed(2)} 508 ${(263 + bob + 10 * waveB).toFixed(2)} L502 ${(254 + bob + 10 * waveB).toFixed(2)} C536 ${(241 + bob - 7 * waveB).toFixed(2)} 562 ${(251 + bob + 5 * waveA).toFixed(2)} 585 ${(273 + bob).toFixed(2)} Z`);
+    byId('bcl-scarf-b').setAttribute('d', `M578 ${(287 + bob).toFixed(2)} C558 ${(289 + bob + 5 * waveB).toFixed(2)} 539 ${(276 + bob - 4 * waveA).toFixed(2)} 515 ${(290 + bob + 9 * waveA).toFixed(2)} L512 ${(281 + bob + 9 * waveA).toFixed(2)} C538 ${(267 + bob - 5 * waveA).toFixed(2)} 562 ${(275 + bob + 5 * waveB).toFixed(2)} 582 ${(279 + bob).toFixed(2)} Z`);
 
-    // Inverse shadow breathing
-    const shadowScale = 1 + bikeBounceY * 0.012;
-    transform('bike-shadow', `translate(592 459) scale(${shadowScale.toFixed(3)} ${(1 + bikeBounceY * 0.025).toFixed(3)})`);
-
-    // 4. Baby upper-body & head joyful secondary motion
-    const torsoDy = sin(2 * theta - 0.35) * 2.8;
-    const torsoDx = cos(2 * theta - 0.35) * 1.1;
-    const torsoTilt = sin(2 * theta - 0.4) * 1.9;
-    transform('baby-torso', `translate(${torsoDx.toFixed(2)} ${torsoDy.toFixed(2)}) rotate(${torsoTilt.toFixed(2)} 554 306)`);
-
-    const headTilt = sin(2 * theta - 1.15) * 3.4 + sin(t * 2.2) * 1.6;
-    const headBob = sin(2 * theta - 1.0) * 1.3;
-    transform('baby-head', `translate(0 ${headBob.toFixed(2)}) rotate(${headTilt.toFixed(2)} 568 224)`);
-
-    const curlTilt = sin(2 * theta - 1.7) * 6.5;
-    transform('hair-curl', `rotate(${curlTilt.toFixed(2)} 600 150)`);
-
-    const bibWave = sin(t * 10.5) * 2.6;
-    transform('baby-bib', `rotate(${bibWave.toFixed(2)} 572 226)`);
-
-    const paciSwing = sin(t * 7.8 - 0.8) * 7 - 2;
-    transform('pacifier-clip', `translate(589 236) rotate(${paciSwing.toFixed(2)})`);
-
-    // Natural eye blinking (~every 3.7s)
-    const blinkCycle = t % 3.7;
-    const isBlinking = blinkCycle > 3.5 && blinkCycle < 3.66;
-    byId('eyes-open').setAttribute('display', isBlinking ? 'none' : 'inline');
-    byId('eyes-blink').setAttribute('display', isBlinking ? 'inline' : 'none');
-
-    // 5. Basket cargo bounce & pinwheel spin
-    const cargoBounce = sin(2 * theta - 0.9) * 2.2;
-    const cargoTilt = sin(2 * theta - 1.1) * 2.4;
-    transform('basket-cargo', `translate(0 ${cargoBounce.toFixed(2)}) rotate(${cargoTilt.toFixed(2)} 716 284)`);
-    transform('pinwheel-spin', `translate(754 244) rotate(${(t * 410) % 360})`);
-
-    // 6. Fluttering handlebar tassels (traveling sine waves cascading below bar-end)
-    const tassels = [
-      { id: 'tassel-0', y0: 278, len: 54, drop: 11, amp: 5.5, ph: 0.0 },
-      { id: 'tassel-1', y0: 279, len: 60, drop: 21, amp: 6.4, ph: 1.4 },
-      { id: 'tassel-2', y0: 280, len: 52, drop: 31, amp: 5.2, ph: 2.8 }
-    ];
-    for (const s of tassels) {
-      const w1 = sin(t * 13.5 - s.ph) * s.amp;
-      const w2 = sin(t * 13.5 - s.ph - 1.5) * (s.amp * 1.35);
-      const x0 = 627, x1 = x0 - s.len * 0.48, x2 = x0 - s.len;
-      const y1 = s.y0 + s.drop * 0.55 + w1;
-      const y2 = s.y0 + s.drop + w2;
-      byId(s.id).setAttribute('d', `M${x0} ${s.y0} Q${x1.toFixed(1)} ${y1.toFixed(1)} ${x2.toFixed(1)} ${y2.toFixed(1)}`);
-    }
-
-    // 7. Exact 2-bone IK for both legs & feet
-    // Near leg
-    const pxN = BBX + CRANK_R * cos(theta), pyN = BBY + CRANK_R * sin(theta);
-    const footDegN = 8 * sin(theta - 0.45) - 3;
-    const axN = pxN - 6, ayN = pyN - 14;
-    const hxN = 546 + torsoDx, hyN = 302 + torsoDy;
-    const [kxN, kyN] = solveIK(hxN, hyN, axN, ayN, THIGH, SHIN, 1);
-    const legNearD = `M${hxN.toFixed(1)} ${hyN.toFixed(1)} L${kxN.toFixed(1)} ${kyN.toFixed(1)} L${axN.toFixed(1)} ${ayN.toFixed(1)}`;
-    byId('leg-near-ink').setAttribute('d', legNearD);
-    byId('leg-near-fill').setAttribute('d', legNearD);
-    const shinAngleN = Math.atan2(ayN - kyN, axN - kxN) * 180 / pi - 90;
-    transform('ankle-near', `translate(${axN.toFixed(1)} ${ayN.toFixed(1)}) rotate(${shinAngleN.toFixed(1)})`);
-    byId('crank-near-ink').setAttribute('x2', pxN.toFixed(1));
-    byId('crank-near-ink').setAttribute('y2', pyN.toFixed(1));
-    byId('crank-near').setAttribute('x2', pxN.toFixed(1));
-    byId('crank-near').setAttribute('y2', pyN.toFixed(1));
-    transform('foot-near', `translate(${pxN.toFixed(1)} ${(pyN - 10.5).toFixed(1)}) rotate(${footDegN.toFixed(1)})`);
-    transform('pedal-near', `translate(${pxN.toFixed(1)} ${pyN.toFixed(1)})`);
-
-    // Far leg (180 degrees out of phase)
-    const thetaF = theta + pi;
-    const pxF = BBX + CRANK_R * cos(thetaF), pyF = BBY + CRANK_R * sin(thetaF);
-    const footDegF = 8 * sin(thetaF - 0.45) - 3;
-    const axF = pxF - 6, ayF = pyF - 14;
-    const hxF = 555 + torsoDx, hyF = 297 + torsoDy;
-    const [kxF, kyF] = solveIK(hxF, hyF, axF, ayF, THIGH, SHIN, 1);
-    const legFarD = `M${hxF.toFixed(1)} ${hyF.toFixed(1)} L${kxF.toFixed(1)} ${kyF.toFixed(1)} L${axF.toFixed(1)} ${ayF.toFixed(1)}`;
-    byId('leg-far-ink').setAttribute('d', legFarD);
-    byId('leg-far-fill').setAttribute('d', legFarD);
-    byId('leg-far-path').setAttribute('d', legFarD);
-    byId('crank-far').setAttribute('x2', pxF.toFixed(1));
-    byId('crank-far').setAttribute('y2', pyF.toFixed(1));
-    transform('foot-far', `translate(${pxF.toFixed(1)} ${(pyF - 11).toFixed(1)}) rotate(${footDegF.toFixed(1)})`);
-    transform('pedal-far', `translate(${pxF.toFixed(1)} ${pyF.toFixed(1)})`);
-
-    // 8. Exact 2-bone IK for both arms (locked to handlebar grips!)
-    const sxN = 561 + torsoDx, syN = 238 + torsoDy;
-    const [exN, eyN] = solveIK(sxN, syN, 636, 274, UPPER_ARM, FORE_ARM, -1);
-    const armNearD = `M${sxN.toFixed(1)} ${syN.toFixed(1)} L${exN.toFixed(1)} ${eyN.toFixed(1)} L636 274`;
-    byId('arm-near-ink').setAttribute('d', armNearD);
-    byId('arm-near-fill').setAttribute('d', armNearD);
-    byId('arm-near-stripe').setAttribute('d', armNearD);
-
-    const sxF = 574 + torsoDx, syF = 235 + torsoDy;
-    const [exF, eyF] = solveIK(sxF, syF, 649, 265, UPPER_ARM, FORE_ARM, -1);
-    const armFarD = `M${sxF.toFixed(1)} ${syF.toFixed(1)} L${exF.toFixed(1)} ${eyF.toFixed(1)} L649 265`;
-    byId('arm-far-sleeve').setAttribute('d', armFarD);
-    byId('arm-far-stripe').setAttribute('d', armFarD);
-
-    // 9. Rear wheel dust puffs
-    for (let i = 0; i < dustEls.length; i++) {
-      const p = (t * 1.45 + i / dustEls.length) % 1;
-      const dx = 440 - p * 68;
-      const dy = 454 - p * 16 - sin(p * pi) * 4;
-      const r = 3.2 + p * 7.5;
-      const op = sin(p * pi) * 0.58;
-      dustEls[i].setAttribute('cx', dx.toFixed(1));
-      dustEls[i].setAttribute('cy', dy.toFixed(1));
-      dustEls[i].setAttribute('r', r.toFixed(1));
-      dustEls[i].setAttribute('opacity', op.toFixed(2));
-    }
-
-    // 10. Fluttering butterflies & floating sunlit motes
-    const b1x = 796 + sin(t * 1.35) * 26;
-    const b1y = 216 + sin(t * 2.9) * 18 + cos(t * 1.1) * 6;
-    const b1Tilt = cos(t * 2.9) * 14 - 8;
-    transform('bfly-1', `translate(${b1x.toFixed(1)} ${b1y.toFixed(1)}) rotate(${b1Tilt.toFixed(1)})`);
-    transform('bfly-1-wings', `scale(${(0.32 + 0.68 * Math.abs(sin(t * 15))).toFixed(3)} 1)`);
-
-    const b2x = 838 + cos(t * 1.15) * 22;
-    const b2y = 254 + sin(t * 3.3 + 1.2) * 14;
-    const b2Tilt = cos(t * 3.3 + 1.2) * 12 - 6;
-    transform('bfly-2', `translate(${b2x.toFixed(1)} ${b2y.toFixed(1)}) rotate(${b2Tilt.toFixed(1)})`);
-    transform('bfly-2-wings', `scale(${(0.32 + 0.68 * Math.abs(sin(t * 17.5 + 0.9))).toFixed(3)} 1)`);
-
-    for (let i = 0; i < moteEls.length; i++) {
-      const m = moteSeeds[i];
-      const mx = ((m.x0 - t * m.vx) % 1240 + 1240) % 1240 - 20;
-      const my = m.y0 + sin(t * m.freq + m.ph) * m.amp;
-      moteEls[i].setAttribute('cx', mx.toFixed(1));
-      moteEls[i].setAttribute('cy', my.toFixed(1));
-    }
-
-    return t * METRES_PER_SEC;
+    transform('bcl-sun-rays', `rotate(${(t * 3.5).toFixed(2)} 884 108)`);
+    transform('bcl-windmill-blades', `rotate(${(t * 26).toFixed(2)} 882 248)`);
+    transform('bcl-cloud-a', `translate(${bclWrap(500, 7, t, 1440, 140).toFixed(1)} 84)`);
+    transform('bcl-cloud-b', `translate(${bclWrap(790, 4.5, t, 1440, 140).toFixed(1)} 145) scale(.72)`);
+    transform('bcl-cloud-c', `translate(${bclWrap(1160, 10, t, 1440, 140).toFixed(1)} 76) scale(.88)`);
+    transform('bcl-bird-a', `translate(${(250 + (t * 16) % 980).toFixed(1)} ${(126 + 6 * sin(t * 1.1)).toFixed(1)})`);
+    transform('bcl-bird-b', `translate(${(330 + (t * 12.5) % 980).toFixed(1)} ${(153 + 4 * sin(t * 1.35 + 1)).toFixed(1)}) scale(.78)`);
+    transform('bcl-meadow-scroll', `translate(${(-((84 * t) % 1600)).toFixed(2)} 0)`);
+    transform('bcl-road-scroll', `translate(${(-((189 * t) % 1600)).toFixed(2)} 0)`);
+    transform('bcl-fore-scroll', `translate(${(-((254 * t) % 1600)).toFixed(2)} 0)`);
+    const shadowScale = 1 + 0.012 * sin(crank * 2 + 0.3);
+    transform('bcl-bike-shadow', `translate(604 486) scale(${shadowScale.toFixed(4)} 1) translate(-604 -486)`);
+    return t * 2.8;
   }
-
   function layoutScene(small) {
-    move('sun-group', small ? 356 : 132, small ? 84 : 84);
+    return small;
   }
   // /EDIT
 
